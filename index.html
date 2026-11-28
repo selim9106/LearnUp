@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta name="learning platform" content="Bootstrap 5.3.0-alpha1" />
+    <meta name="Selim Elyahyioui" content="5XFRONT" />
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/x-icon" href="pictures/icons/learn-icon.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet" />
+    <title>Learning Platform</title>
+  </head>
+  <body>
+    <header class="w-auto">
+      <!-- Navigation -->
+      <nav class="navbar navbar-expand-xl bg-body-tertiary border-bottom">
+        <div class="container-fluid px-4">
+          <a
+            class="navbar-brand d-flex align-items-center mb-0"
+            href="index.html">
+            <img
+              src="pictures/icons/learn-icon.png"
+              alt="LearnUp Logo"
+              width="30"
+              height="30"
+              class="d-inline-block align-text-top me-2" />
+            <span>LearnUp</span>
+          </a>
+          <button
+            class="navbar-toggler ms-auto"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarBasic"
+            aria-controls="navbarBasic"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-xl-end"
+            id="navbarBasic">
+            <ul class="navbar-nav mb-2 mb-xl-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html"
+                  >Accueil</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="exercices.html">Exercices</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="ressources.html">Ressources</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+            </ul>
+
+            <div class="d-flex justify-content-xl-end mt-3 mt-xl-0 ms-xl-3">
+              <button
+                type="button"
+                class="btn btn-outline-primary btn-sm"
+                id="themeToggle"
+                aria-label="Activer le mode sombre"
+                aria-pressed="false">
+                <span class="visually-hidden">Activer le mode sombre</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="container my-5 px-4">
+      <h1 class="mb-4 text-center t">Bienvenue sur LearnUp !</h1>
+      <figure
+        class="d-flex flex-column justify-content-center align-items-center">
+        <img
+          src="pictures/Mesa de trabajo 1.png"
+          alt="Illustration d'apprentissage"
+          class="img-fluid hero-image mb-0" />
+        <figcaption class="text-center text-muted fst-italic">
+          Illustration designed by
+          <a
+            href="https://www.magnific.com/free-vector/modern-hand-drawn-education-concept_2826347.htm"
+            target="_blank"
+            >Magnific</a
+          >
+        </figcaption>
+      </figure>
+      <h2 class="mb-3 text-center fst-italic">
+        Apprends à ton rythme, progresse à ta vitesse.
+      </h2>
+
+      <p class="lead text-center">
+        Bienvenue sur EduZone, la plateforme éducative interactive conçue pour
+        les élèves du secondaire.<br />Entraîne-toi en mathématiques, en
+        français et en sciences grâce à des exercices variés, corrigés et
+        accessibles partout.
+      </p>
+      <div class="text-center">
+        <a href="exercices.html" class="btn btn-primary mt-3">Commencer</a>
+      </div>
+    </main>
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

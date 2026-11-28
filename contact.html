@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta name="learning platform" content="Bootstrap 5.3.0-alpha1" />
+    <meta name="Selim Elyahyioui" content="5XFRONT" />
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/x-icon" href="pictures/icons/learn-icon.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet" />
+    <title>Learning Platform</title>
+  </head>
+  <body>
+    <header class="w-auto">
+      <!-- Navigation -->
+      <nav class="navbar navbar-expand-xl bg-body-tertiary border-bottom">
+        <div class="container-fluid px-4">
+          <a
+            class="navbar-brand d-flex align-items-center mb-0"
+            href="index.html">
+            <img
+              src="pictures/icons/learn-icon.png"
+              alt="LearnUp Logo"
+              width="30"
+              height="30"
+              class="d-inline-block align-text-top me-2" />
+            <span>LearnUp</span>
+          </a>
+          <button
+            class="navbar-toggler ms-auto"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarBasic"
+            aria-controls="navbarBasic"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-xl-end"
+            id="navbarBasic">
+            <ul class="navbar-nav mb-2 mb-xl-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html"
+                  >Accueil</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="exercices.html">Exercices</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="ressources.html">Ressources</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+            </ul>
+
+            <div class="d-flex justify-content-xl-end mt-3 mt-xl-0 ms-xl-3">
+              <button
+                type="button"
+                class="btn btn-outline-primary btn-sm"
+                id="themeToggle"
+                aria-label="Activer le mode sombre"
+                aria-pressed="false">
+                <span class="visually-hidden">Activer le mode sombre</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="container my-5 px-4">
+      <h1 class="mb-4 text-center t">Contact</h1>
+
+      <section class="my-5">
+        <h2 class="mb-3">Formulaire de contact</h2>
+        <!-- novalidate prevent the browser default validation to make bootstrap validation work (and UI feedback appears properly)-->
+        <form id="contactForm" novalidate>
+          <div class="mb-3">
+            <label for="name" class="form-label">Nom</label>
+            <input
+              type="text"
+              class="form-control"
+              id="name"
+              placeholder="Votre nom "
+              required
+              minlength="2" />
+              <div class="invalid-feedback">
+                Veuillez entrer votre nom (minimum 2 caractères).
+              </div>
+          </div>
+          
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input
+              type="email"
+              class="form-control"
+              id="email"
+              placeholder="Votre email"
+              required />
+            <div class="invalid-feedback">
+              Veuillez entrer une adresse email valide.
+            </div>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea
+              class="form-control"
+              id="message"
+              rows="5"
+              placeholder="Votre message"
+              required
+              minlength="10"></textarea>
+            <div class="invalid-feedback">
+              Veuillez entrer un message (minimum 10 caractères).
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary">Envoyer</button>
+        </form>
+      </section>
+      <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="successToast" class="toast align-items-center text-bg-success border-0" role="alert" aria-live="assertive">
+          <div class="d-flex">
+            <div class="toast-body">
+              Message envoyé avec succès !
+            </div>
+            <button type="button" class="btn-close btn-close-white me-2 m-auto"
+                    data-bs-dismiss="toast" aria-label="Fermer"></button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

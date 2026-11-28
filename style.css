@@ -1,0 +1,88 @@
+:root {
+  --bs-primary: #4f46e5; /* indigo */
+  --bs-primary-rgb: 79, 70, 229; /* needed for opacity utilities */
+  --bs-secondary: #10b981; /* emerald green */
+  --bs-secondary-rgb: 16, 185, 129;
+
+  --site-body-bg: #f8f7ff;
+  --site-body-color: #1e1b4b;
+  --site-surface-bg: #ffffff;
+  --site-navbar-bg: rgba(248, 247, 255, 0.9);
+
+  /* --bs-border-radius:  0.75rem;  rounder cards everywhere */
+  --bs-font-sans-serif: "Inter", sans-serif;
+}
+
+[data-bs-theme="dark"] {
+  --site-body-bg: #0f172a;
+  --site-body-color: #e2e8f0;
+  --site-surface-bg: #111827;
+  --site-navbar-bg: rgba(15, 23, 42, 0.92);
+}
+
+body {
+  background-color: var(--site-body-bg);
+  color: var(--site-body-color);
+}
+
+.navbar {
+  background-color: var(--site-navbar-bg) !important;
+  backdrop-filter: blur(12px);
+}
+
+.navbar,
+.navbar .nav-link,
+.navbar .navbar-brand {
+  color: var(--site-body-color);
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+  color: var(--bs-primary);
+}
+
+.pdf-item,
+.modal-content,
+.card,
+.table,
+.form-control,
+.form-select {
+  background-color: var(--site-surface-bg);
+}
+
+.form-control,
+.form-select {
+  color: var(--site-body-color);
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 400px;
+}
+
+@media (max-width: 575.98px) {
+  .hero-image {
+    max-width: 240px;
+  }
+}
+
+/* Buttons */
+.btn-primary {
+  --bs-btn-bg: #4b63dc;
+  --bs-btn-border-color: #4b63dc;
+  --bs-btn-hover-bg: #203088;
+}
+
+/* Level icons color fix */
+.cls-1 {
+  fill: #4f46e5;
+} /* primary — active bars */
+.cls-2 {
+  fill: #cbd5e1;
+} /* grey — inactive bars */
+.cls-3 {
+  fill: #4f46e5;
+}
+.cls-4 {
+  fill: #cbd5e1;
+}

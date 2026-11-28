@@ -1,0 +1,3732 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 40 40">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#Nueva_muestra_de_degradado_5-21);
+      }
+
+      .cls-2 {
+        fill: url(#Degradado_sin_nombre_150-53);
+      }
+
+      .cls-3 {
+        fill: url(#Nueva_muestra_de_degradado_5-8);
+      }
+
+      .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13 {
+        mix-blend-mode: multiply;
+      }
+
+      .cls-14 {
+        fill: url(#Degradado_sin_nombre_150-35);
+      }
+
+      .cls-15 {
+        fill: url(#Nueva_muestra_de_degradado_5-27);
+      }
+
+      .cls-16 {
+        fill: url(#Degradado_sin_nombre_150-22);
+      }
+
+      .cls-17 {
+        filter: url(#luminosity-invert-36);
+      }
+
+      .cls-18 {
+        filter: url(#luminosity-invert-62);
+      }
+
+      .cls-19 {
+        filter: url(#luminosity-invert-87);
+      }
+
+      .cls-20 {
+        mask: url(#mask-35);
+      }
+
+      .cls-21 {
+        filter: url(#luminosity-invert-34);
+      }
+
+      .cls-22 {
+        fill: url(#Nueva_muestra_de_degradado_5-37);
+      }
+
+      .cls-23 {
+        fill: url(#Degradado_sin_nombre_150-38);
+      }
+
+      .cls-24 {
+        mask: url(#mask-104);
+      }
+
+      .cls-25 {
+        mask: url(#mask-64);
+      }
+
+      .cls-26 {
+        mask: url(#mask-15);
+      }
+
+      .cls-27 {
+        mask: url(#mask-105);
+      }
+
+      .cls-28 {
+        filter: url(#luminosity-invert-88);
+      }
+
+      .cls-29 {
+        fill: url(#Degradado_sin_nombre_150-12);
+      }
+
+      .cls-30 {
+        fill: url(#Degradado_sin_nombre_150-44);
+      }
+
+      .cls-31 {
+        filter: url(#luminosity-invert-122);
+      }
+
+      .cls-32 {
+        filter: url(#luminosity-invert-17);
+      }
+
+      .cls-33 {
+        mask: url(#mask-5);
+      }
+
+      .cls-34 {
+        mask: url(#mask-78);
+      }
+
+      .cls-35 {
+        mask: url(#mask-13);
+      }
+
+      .cls-36 {
+        mask: url(#mask-106);
+      }
+
+      .cls-37 {
+        fill: url(#Degradado_sin_nombre_150-63);
+      }
+
+      .cls-38 {
+        fill: url(#Degradado_sin_nombre_150-4);
+      }
+
+      .cls-39 {
+        mask: url(#mask-63);
+      }
+
+      .cls-40 {
+        fill: url(#Degradado_sin_nombre_150);
+      }
+
+      .cls-41 {
+        filter: url(#luminosity-invert-41);
+      }
+
+      .cls-4 {
+        fill: url(#Nueva_muestra_de_degradado_5-7);
+      }
+
+      .cls-42 {
+        mask: url(#mask-79);
+      }
+
+      .cls-43 {
+        fill: url(#Degradado_sin_nombre_150-2);
+      }
+
+      .cls-44 {
+        filter: url(#luminosity-invert-22);
+      }
+
+      .cls-45 {
+        fill: url(#Nueva_muestra_de_degradado_5-30);
+      }
+
+      .cls-46 {
+        filter: url(#luminosity-invert-120);
+      }
+
+      .cls-47 {
+        filter: url(#luminosity-invert-112);
+      }
+
+      .cls-48 {
+        fill: url(#Nueva_muestra_de_degradado_5-12);
+      }
+
+      .cls-49 {
+        fill: url(#Degradado_sin_nombre_150-71);
+      }
+
+      .cls-50 {
+        filter: url(#luminosity-invert-30);
+      }
+
+      .cls-51 {
+        mask: url(#mask-1);
+      }
+
+      .cls-52 {
+        mask: url(#mask-56);
+      }
+
+      .cls-53 {
+        filter: url(#luminosity-invert-79);
+      }
+
+      .cls-54 {
+        filter: url(#luminosity-invert-3);
+      }
+
+      .cls-55 {
+        fill: url(#Degradado_sin_nombre_150-30);
+      }
+
+      .cls-56 {
+        filter: url(#luminosity-invert-69);
+      }
+
+      .cls-57 {
+        mask: url(#mask-103);
+      }
+
+      .cls-58 {
+        fill: url(#Degradado_sin_nombre_150-76);
+      }
+
+      .cls-59 {
+        filter: url(#luminosity-invert-54);
+      }
+
+      .cls-60 {
+        filter: url(#luminosity-invert-111);
+      }
+
+      .cls-61 {
+        mask: url(#mask-107);
+      }
+
+      .cls-62 {
+        filter: url(#luminosity-invert-68);
+      }
+
+      .cls-63 {
+        mask: url(#mask-110);
+      }
+
+      .cls-64 {
+        filter: url(#luminosity-invert-78);
+      }
+
+      .cls-65 {
+        fill: url(#Degradado_sin_nombre_150-26);
+      }
+
+      .cls-66 {
+        mask: url(#mask-111);
+      }
+
+      .cls-67 {
+        mask: url(#mask-77);
+      }
+
+      .cls-68 {
+        fill: url(#Degradado_sin_nombre_150-48);
+      }
+
+      .cls-69 {
+        filter: url(#luminosity-invert-59);
+      }
+
+      .cls-70 {
+        fill: url(#Nueva_muestra_de_degradado_5-43);
+      }
+
+      .cls-5 {
+        fill: #fff;
+        filter: url(#outer-glow-1);
+        opacity: .57;
+      }
+
+      .cls-71 {
+        mask: url(#mask-120);
+      }
+
+      .cls-72 {
+        fill: url(#Degradado_sin_nombre_149);
+      }
+
+      .cls-73 {
+        filter: url(#luminosity-invert-110);
+      }
+
+      .cls-74 {
+        fill: url(#Degradado_sin_nombre_150-68);
+      }
+
+      .cls-75 {
+        fill: url(#Degradado_sin_nombre_150-9);
+      }
+
+      .cls-76 {
+        mask: url(#mask-112);
+      }
+
+      .cls-77 {
+        mask: url(#mask-80);
+      }
+
+      .cls-78 {
+        mask: url(#mask-10);
+      }
+
+      .cls-79 {
+        mask: url(#mask-46);
+      }
+
+      .cls-80 {
+        mask: url(#mask-6);
+      }
+
+      .cls-81 {
+        filter: url(#luminosity-invert-46);
+      }
+
+      .cls-82 {
+        fill: url(#Degradado_sin_nombre_148);
+      }
+
+      .cls-83 {
+        mask: url(#mask-97);
+      }
+
+      .cls-84 {
+        filter: url(#luminosity-invert-118);
+      }
+
+      .cls-85 {
+        filter: url(#luminosity-invert-74);
+      }
+
+      .cls-86 {
+        mask: url(#mask-7);
+      }
+
+      .cls-87 {
+        mask: url(#mask-18);
+      }
+
+      .cls-88 {
+        filter: url(#luminosity-invert-58);
+      }
+
+      .cls-89 {
+        filter: url(#luminosity-invert-52);
+      }
+
+      .cls-90 {
+        fill: url(#Degradado_sin_nombre_150-24);
+      }
+
+      .cls-91 {
+        fill: url(#Degradado_sin_nombre_150-61);
+      }
+
+      .cls-92 {
+        filter: url(#luminosity-invert-12);
+      }
+
+      .cls-93 {
+        mask: url(#mask-17);
+      }
+
+      .cls-94 {
+        mask: url(#mask);
+      }
+
+      .cls-95 {
+        fill: url(#Degradado_sin_nombre_150-65);
+      }
+
+      .cls-96 {
+        fill: url(#Degradado_sin_nombre_150-16);
+      }
+
+      .cls-97 {
+        fill: url(#Nueva_muestra_de_degradado_5-38);
+      }
+
+      .cls-98 {
+        mask: url(#mask-101);
+      }
+
+      .cls-99 {
+        fill: url(#Degradado_sin_nombre_150-77);
+      }
+
+      .cls-100 {
+        fill: url(#Degradado_sin_nombre_150-32);
+      }
+
+      .cls-101 {
+        filter: url(#luminosity-invert-106);
+      }
+
+      .cls-102 {
+        filter: url(#luminosity-invert-21);
+      }
+
+      .cls-103 {
+        fill: url(#Degradado_sin_nombre_150-54);
+      }
+
+      .cls-104 {
+        filter: url(#luminosity-invert-14);
+      }
+
+      .cls-105 {
+        filter: url(#luminosity-invert-66);
+      }
+
+      .cls-106 {
+        filter: url(#luminosity-invert-35);
+      }
+
+      .cls-6 {
+        fill: url(#Nueva_muestra_de_degradado_5-5);
+      }
+
+      .cls-107 {
+        mask: url(#mask-30);
+      }
+
+      .cls-108 {
+        mask: url(#mask-117);
+      }
+
+      .cls-109 {
+        fill: url(#Degradado_sin_nombre_150-34);
+      }
+
+      .cls-110 {
+        mask: url(#mask-37);
+      }
+
+      .cls-111 {
+        mask: url(#mask-73);
+      }
+
+      .cls-112 {
+        mask: url(#mask-67);
+      }
+
+      .cls-113 {
+        filter: url(#luminosity-invert-100);
+      }
+
+      .cls-114 {
+        fill: url(#Degradado_sin_nombre_150-70);
+      }
+
+      .cls-115 {
+        mask: url(#mask-93);
+      }
+
+      .cls-116 {
+        mask: url(#mask-20);
+      }
+
+      .cls-117 {
+        fill: url(#Degradado_sin_nombre_150-14);
+      }
+
+      .cls-118 {
+        mask: url(#mask-38);
+      }
+
+      .cls-7 {
+        fill: url(#Nueva_muestra_de_degradado_5-4);
+      }
+
+      .cls-119 {
+        fill: url(#Degradado_sin_nombre_150-60);
+      }
+
+      .cls-120 {
+        fill: url(#Degradado_sin_nombre_150-78);
+      }
+
+      .cls-121 {
+        fill: url(#Degradado_sin_nombre_150-67);
+      }
+
+      .cls-122 {
+        filter: url(#luminosity-invert-65);
+      }
+
+      .cls-123 {
+        fill: url(#Nueva_muestra_de_degradado_5);
+      }
+
+      .cls-124 {
+        fill: url(#Nueva_muestra_de_degradado_5-11);
+      }
+
+      .cls-125 {
+        fill: url(#Degradado_sin_nombre_150-69);
+      }
+
+      .cls-126 {
+        filter: url(#luminosity-invert-80);
+      }
+
+      .cls-127 {
+        fill: url(#Degradado_sin_nombre_150-15);
+      }
+
+      .cls-128 {
+        fill: url(#Degradado_sin_nombre_150-79);
+      }
+
+      .cls-129 {
+        fill: url(#Degradado_sin_nombre_150-6);
+      }
+
+      .cls-130 {
+        mask: url(#mask-59);
+      }
+
+      .cls-131 {
+        mask: url(#mask-81);
+      }
+
+      .cls-132 {
+        filter: url(#luminosity-invert-33);
+      }
+
+      .cls-133 {
+        filter: url(#luminosity-invert-57);
+      }
+
+      .cls-134 {
+        fill: url(#Degradado_sin_nombre_150-17);
+      }
+
+      .cls-135 {
+        filter: url(#luminosity-invert-6);
+      }
+
+      .cls-136 {
+        mask: url(#mask-50);
+      }
+
+      .cls-137 {
+        filter: url(#luminosity-invert-53);
+      }
+
+      .cls-138 {
+        mask: url(#mask-8);
+      }
+
+      .cls-139 {
+        fill: url(#Degradado_sin_nombre_150-41);
+      }
+
+      .cls-140 {
+        mask: url(#mask-36);
+      }
+
+      .cls-141 {
+        filter: url(#luminosity-invert-16);
+      }
+
+      .cls-142 {
+        fill: url(#Degradado_sin_nombre_150-62);
+      }
+
+      .cls-143 {
+        fill: url(#Degradado_sin_nombre_150-51);
+      }
+
+      .cls-144 {
+        mask: url(#mask-83);
+      }
+
+      .cls-145 {
+        mask: url(#mask-2);
+      }
+
+      .cls-146 {
+        mask: url(#mask-100);
+      }
+
+      .cls-147 {
+        mask: url(#mask-57);
+      }
+
+      .cls-148 {
+        fill: url(#Degradado_sin_nombre_150-75);
+      }
+
+      .cls-149 {
+        mask: url(#mask-31);
+      }
+
+      .cls-150 {
+        filter: url(#luminosity-invert-63);
+      }
+
+      .cls-151 {
+        filter: url(#luminosity-invert-15);
+      }
+
+      .cls-152 {
+        mask: url(#mask-9);
+      }
+
+      .cls-153 {
+        filter: url(#luminosity-invert-13);
+      }
+
+      .cls-154 {
+        filter: url(#luminosity-invert-95);
+      }
+
+      .cls-155 {
+        filter: url(#luminosity-invert-40);
+      }
+
+      .cls-156 {
+        filter: url(#luminosity-invert-73);
+      }
+
+      .cls-157 {
+        filter: url(#luminosity-invert-64);
+      }
+
+      .cls-158 {
+        fill: url(#Degradado_sin_nombre_150-84);
+      }
+
+      .cls-8 {
+        fill: url(#Nueva_muestra_de_degradado_5-6);
+      }
+
+      .cls-159 {
+        fill: url(#Nueva_muestra_de_degradado_5-25);
+      }
+
+      .cls-160 {
+        filter: url(#luminosity-invert-4);
+      }
+
+      .cls-161 {
+        fill: url(#Degradado_sin_nombre_150-80);
+      }
+
+      .cls-162 {
+        mask: url(#mask-87);
+      }
+
+      .cls-163 {
+        fill: url(#Degradado_sin_nombre_150-74);
+      }
+
+      .cls-164 {
+        mask: url(#mask-95);
+      }
+
+      .cls-165 {
+        filter: url(#luminosity-invert-93);
+      }
+
+      .cls-166 {
+        filter: url(#luminosity-invert-92);
+      }
+
+      .cls-167 {
+        fill: url(#Nueva_muestra_de_degradado_5-14);
+      }
+
+      .cls-168 {
+        filter: url(#luminosity-invert-31);
+      }
+
+      .cls-169 {
+        fill: url(#Degradado_sin_nombre_150-57);
+      }
+
+      .cls-170 {
+        filter: url(#luminosity-invert-20);
+      }
+
+      .cls-171 {
+        filter: url(#luminosity-invert-101);
+      }
+
+      .cls-172 {
+        filter: url(#luminosity-invert-24);
+      }
+
+      .cls-173 {
+        mask: url(#mask-21);
+      }
+
+      .cls-174 {
+        isolation: isolate;
+      }
+
+      .cls-175 {
+        mask: url(#mask-109);
+      }
+
+      .cls-176 {
+        mask: url(#mask-43);
+      }
+
+      .cls-177 {
+        filter: url(#luminosity-invert-27);
+      }
+
+      .cls-178 {
+        filter: url(#luminosity-invert-45);
+      }
+
+      .cls-179 {
+        fill: url(#Nueva_muestra_de_degradado_5-36);
+      }
+
+      .cls-180 {
+        fill: url(#Degradado_sin_nombre_150-66);
+      }
+
+      .cls-181 {
+        filter: url(#luminosity-invert-119);
+      }
+
+      .cls-182 {
+        mask: url(#mask-102);
+      }
+
+      .cls-183 {
+        filter: url(#luminosity-invert-113);
+      }
+
+      .cls-184 {
+        filter: url(#luminosity-invert-104);
+      }
+
+      .cls-185 {
+        fill: url(#Nueva_muestra_de_degradado_5-24);
+      }
+
+      .cls-186 {
+        fill: url(#Degradado_sin_nombre_150-49);
+      }
+
+      .cls-187 {
+        fill: url(#Nueva_muestra_de_degradado_5-44);
+        filter: url(#outer-glow-2);
+      }
+
+      .cls-188 {
+        mask: url(#mask-65);
+      }
+
+      .cls-189 {
+        filter: url(#luminosity-invert-9);
+      }
+
+      .cls-190 {
+        filter: url(#luminosity-invert-56);
+      }
+
+      .cls-191 {
+        filter: url(#luminosity-invert-70);
+      }
+
+      .cls-192 {
+        filter: url(#luminosity-invert-55);
+      }
+
+      .cls-193 {
+        fill: url(#Degradado_sin_nombre_150-59);
+      }
+
+      .cls-194 {
+        filter: url(#luminosity-invert-47);
+      }
+
+      .cls-195 {
+        mask: url(#mask-28);
+      }
+
+      .cls-196 {
+        mask: url(#mask-47);
+      }
+
+      .cls-197 {
+        mask: url(#mask-42);
+      }
+
+      .cls-198 {
+        filter: url(#luminosity-invert-42);
+      }
+
+      .cls-199 {
+        fill: url(#Degradado_sin_nombre_150-10);
+      }
+
+      .cls-200 {
+        filter: url(#luminosity-invert-18);
+      }
+
+      .cls-201 {
+        mask: url(#mask-23);
+      }
+
+      .cls-202 {
+        fill: url(#Degradado_sin_nombre_150-83);
+      }
+
+      .cls-203 {
+        filter: url(#luminosity-invert-39);
+      }
+
+      .cls-204 {
+        mask: url(#mask-39);
+      }
+
+      .cls-205 {
+        filter: url(#luminosity-invert-7);
+      }
+
+      .cls-206 {
+        filter: url(#luminosity-invert-99);
+      }
+
+      .cls-207 {
+        mask: url(#mask-53);
+      }
+
+      .cls-9 {
+        fill: url(#Degradado_sin_nombre_166);
+      }
+
+      .cls-208 {
+        fill: url(#Degradado_sin_nombre_150-13);
+      }
+
+      .cls-209 {
+        fill: url(#Degradado_sin_nombre_150-11);
+      }
+
+      .cls-210 {
+        filter: url(#luminosity-invert-43);
+      }
+
+      .cls-211 {
+        fill: url(#Degradado_sin_nombre_150-40);
+      }
+
+      .cls-212 {
+        filter: url(#luminosity-invert-29);
+      }
+
+      .cls-213 {
+        mask: url(#mask-34);
+      }
+
+      .cls-214 {
+        fill: url(#Nueva_muestra_de_degradado_5-23);
+      }
+
+      .cls-215 {
+        mask: url(#mask-26);
+      }
+
+      .cls-216 {
+        fill: url(#Degradado_sin_nombre_150-56);
+      }
+
+      .cls-217 {
+        filter: url(#luminosity-invert-10);
+      }
+
+      .cls-218 {
+        mask: url(#mask-55);
+      }
+
+      .cls-219 {
+        mask: url(#mask-62);
+      }
+
+      .cls-220 {
+        mask: url(#mask-61);
+      }
+
+      .cls-221 {
+        filter: url(#luminosity-invert-61);
+      }
+
+      .cls-222 {
+        fill: url(#Degradado_sin_nombre_150-5);
+      }
+
+      .cls-223 {
+        fill: url(#Degradado_sin_nombre_150-19);
+      }
+
+      .cls-224 {
+        fill: url(#Nueva_muestra_de_degradado_5-19);
+      }
+
+      .cls-225 {
+        filter: url(#luminosity-invert-75);
+      }
+
+      .cls-226 {
+        mask: url(#mask-54);
+      }
+
+      .cls-227 {
+        filter: url(#luminosity-invert-117);
+      }
+
+      .cls-228 {
+        filter: url(#luminosity-invert-71);
+      }
+
+      .cls-229 {
+        mask: url(#mask-24);
+      }
+
+      .cls-230 {
+        filter: url(#luminosity-invert-50);
+      }
+
+      .cls-231 {
+        fill: url(#Degradado_sin_nombre_150-28);
+      }
+
+      .cls-232 {
+        filter: url(#luminosity-invert-89);
+      }
+
+      .cls-233 {
+        mask: url(#mask-88);
+      }
+
+      .cls-234 {
+        fill: url(#Degradado_sin_nombre_150-33);
+      }
+
+      .cls-235 {
+        mask: url(#mask-119);
+      }
+
+      .cls-236 {
+        mask: url(#mask-66);
+      }
+
+      .cls-237 {
+        filter: url(#luminosity-invert-85);
+      }
+
+      .cls-238 {
+        mask: url(#mask-16);
+      }
+
+      .cls-239 {
+        filter: url(#luminosity-invert-84);
+      }
+
+      .cls-240 {
+        fill: url(#Degradado_sin_nombre_150-37);
+      }
+
+      .cls-241 {
+        mask: url(#mask-89);
+      }
+
+      .cls-242 {
+        fill: url(#Degradado_sin_nombre_150-29);
+      }
+
+      .cls-243 {
+        mask: url(#mask-32);
+      }
+
+      .cls-244 {
+        fill: url(#Degradado_sin_nombre_150-82);
+      }
+
+      .cls-245 {
+        mask: url(#mask-115);
+      }
+
+      .cls-246 {
+        mask: url(#mask-19);
+      }
+
+      .cls-247 {
+        filter: url(#luminosity-invert-109);
+      }
+
+      .cls-248 {
+        fill: url(#Degradado_sin_nombre_150-18);
+      }
+
+      .cls-249 {
+        fill: url(#Degradado_sin_nombre_150-52);
+      }
+
+      .cls-250 {
+        filter: url(#luminosity-invert-82);
+      }
+
+      .cls-251 {
+        fill: url(#Nueva_muestra_de_degradado_5-40);
+      }
+
+      .cls-252 {
+        mask: url(#mask-76);
+      }
+
+      .cls-253 {
+        fill: url(#Nueva_muestra_de_degradado_5-41);
+      }
+
+      .cls-254 {
+        filter: url(#luminosity-invert-11);
+      }
+
+      .cls-255 {
+        fill: url(#Degradado_sin_nombre_154);
+      }
+
+      .cls-256 {
+        mask: url(#mask-51);
+      }
+
+      .cls-257 {
+        filter: url(#luminosity-invert-51);
+      }
+
+      .cls-258 {
+        filter: url(#luminosity-invert-90);
+      }
+
+      .cls-259 {
+        fill: url(#Degradado_sin_nombre_150-39);
+      }
+
+      .cls-11 {
+        fill: url(#Nueva_muestra_de_degradado_5-9);
+      }
+
+      .cls-260 {
+        mask: url(#mask-94);
+      }
+
+      .cls-261 {
+        filter: url(#luminosity-invert-23);
+      }
+
+      .cls-262 {
+        fill: url(#Nueva_muestra_de_degradado_5-16);
+      }
+
+      .cls-263 {
+        mask: url(#mask-33);
+      }
+
+      .cls-264 {
+        fill: url(#Degradado_sin_nombre_150-31);
+      }
+
+      .cls-265 {
+        fill: url(#Degradado_sin_nombre_150-20);
+      }
+
+      .cls-266 {
+        mask: url(#mask-58);
+      }
+
+      .cls-267 {
+        filter: url(#luminosity-invert-103);
+      }
+
+      .cls-268 {
+        fill: url(#Nueva_muestra_de_degradado_5-17);
+      }
+
+      .cls-269 {
+        fill: url(#Degradado_sin_nombre_150-8);
+      }
+
+      .cls-270 {
+        mask: url(#mask-25);
+      }
+
+      .cls-271 {
+        fill: url(#Degradado_sin_nombre_150-45);
+      }
+
+      .cls-272 {
+        fill: url(#Nueva_muestra_de_degradado_5-34);
+      }
+
+      .cls-273 {
+        fill: url(#Degradado_sin_nombre_150-43);
+      }
+
+      .cls-274 {
+        mask: url(#mask-72);
+      }
+
+      .cls-275 {
+        filter: url(#luminosity-invert-94);
+      }
+
+      .cls-276 {
+        mask: url(#mask-29);
+      }
+
+      .cls-277 {
+        filter: url(#luminosity-invert-91);
+      }
+
+      .cls-278 {
+        mask: url(#mask-113);
+      }
+
+      .cls-279 {
+        fill: url(#Degradado_sin_nombre_150-81);
+      }
+
+      .cls-280 {
+        fill: url(#Nueva_muestra_de_degradado_5-42);
+      }
+
+      .cls-281 {
+        fill: url(#Nueva_muestra_de_degradado_5-22);
+      }
+
+      .cls-282 {
+        filter: url(#luminosity-invert-38);
+      }
+
+      .cls-283 {
+        filter: url(#luminosity-invert-48);
+      }
+
+      .cls-284 {
+        mask: url(#mask-49);
+      }
+
+      .cls-285 {
+        fill: url(#Nueva_muestra_de_degradado_5-20);
+      }
+
+      .cls-286 {
+        fill: url(#Degradado_sin_nombre_150-73);
+      }
+
+      .cls-287 {
+        filter: url(#luminosity-invert-105);
+      }
+
+      .cls-288 {
+        filter: url(#luminosity-invert-86);
+      }
+
+      .cls-289 {
+        filter: url(#luminosity-invert-121);
+      }
+
+      .cls-290 {
+        mask: url(#mask-11);
+      }
+
+      .cls-291 {
+        mask: url(#mask-48);
+      }
+
+      .cls-292 {
+        mask: url(#mask-121);
+      }
+
+      .cls-293 {
+        filter: url(#luminosity-invert-25);
+      }
+
+      .cls-294 {
+        filter: url(#luminosity-invert-116);
+      }
+
+      .cls-12 {
+        opacity: .75;
+      }
+
+      .cls-295 {
+        mask: url(#mask-98);
+      }
+
+      .cls-296 {
+        fill: url(#Nueva_muestra_de_degradado_5-2);
+      }
+
+      .cls-297 {
+        fill: url(#Degradado_sin_nombre_150-58);
+      }
+
+      .cls-298 {
+        fill: url(#Degradado_sin_nombre_150-50);
+      }
+
+      .cls-299 {
+        filter: url(#luminosity-invert-37);
+      }
+
+      .cls-300 {
+        filter: url(#luminosity-invert-32);
+      }
+
+      .cls-301 {
+        fill: url(#Nueva_muestra_de_degradado_5-26);
+      }
+
+      .cls-302 {
+        mask: url(#mask-12);
+      }
+
+      .cls-303 {
+        mask: url(#mask-44);
+      }
+
+      .cls-304 {
+        filter: url(#luminosity-invert-8);
+      }
+
+      .cls-305 {
+        fill: url(#Nueva_muestra_de_degradado_5-39);
+      }
+
+      .cls-306 {
+        fill: url(#Nueva_muestra_de_degradado_5-15);
+      }
+
+      .cls-307 {
+        mask: url(#mask-90);
+      }
+
+      .cls-308 {
+        mask: url(#mask-85);
+      }
+
+      .cls-309 {
+        mask: url(#mask-69);
+      }
+
+      .cls-310 {
+        mask: url(#mask-60);
+      }
+
+      .cls-311 {
+        fill: url(#Degradado_sin_nombre_150-23);
+      }
+
+      .cls-312 {
+        fill: url(#Nueva_muestra_de_degradado_5-31);
+      }
+
+      .cls-313 {
+        fill: url(#Nueva_muestra_de_degradado_5-18);
+      }
+
+      .cls-314 {
+        fill: url(#Nueva_muestra_de_degradado_5-35);
+      }
+
+      .cls-315 {
+        mask: url(#mask-22);
+      }
+
+      .cls-316 {
+        filter: url(#luminosity-invert-102);
+      }
+
+      .cls-317 {
+        mask: url(#mask-75);
+      }
+
+      .cls-318 {
+        fill: url(#Degradado_sin_nombre_150-46);
+      }
+
+      .cls-319 {
+        mask: url(#mask-45);
+      }
+
+      .cls-320 {
+        fill: url(#Nueva_muestra_de_degradado_5-33);
+      }
+
+      .cls-321 {
+        fill: url(#Degradado_sin_nombre_154-2);
+      }
+
+      .cls-322 {
+        mask: url(#mask-99);
+      }
+
+      .cls-323 {
+        fill: url(#Degradado_sin_nombre_150-42);
+      }
+
+      .cls-324 {
+        mask: url(#mask-4);
+      }
+
+      .cls-325 {
+        fill: url(#Nueva_muestra_de_degradado_5-13);
+      }
+
+      .cls-326 {
+        filter: url(#luminosity-invert-60);
+      }
+
+      .cls-327 {
+        mask: url(#mask-74);
+      }
+
+      .cls-328 {
+        filter: url(#luminosity-invert-114);
+      }
+
+      .cls-329 {
+        fill: url(#Nueva_muestra_de_degradado_5-32);
+      }
+
+      .cls-330 {
+        filter: url(#luminosity-invert-96);
+      }
+
+      .cls-331 {
+        fill: url(#Degradado_sin_nombre_150-55);
+      }
+
+      .cls-332 {
+        filter: url(#luminosity-invert-19);
+      }
+
+      .cls-333 {
+        filter: url(#luminosity-invert-81);
+      }
+
+      .cls-334 {
+        mask: url(#mask-70);
+      }
+
+      .cls-335 {
+        mask: url(#mask-122);
+      }
+
+      .cls-336 {
+        filter: url(#luminosity-invert-2);
+      }
+
+      .cls-337 {
+        filter: url(#luminosity-invert-26);
+      }
+
+      .cls-338 {
+        fill: url(#Degradado_sin_nombre_150-27);
+      }
+
+      .cls-339 {
+        mask: url(#mask-96);
+      }
+
+      .cls-340 {
+        fill: url(#Degradado_sin_nombre_150-72);
+      }
+
+      .cls-341 {
+        fill: url(#Nueva_muestra_de_degradado_5-28);
+      }
+
+      .cls-342 {
+        mask: url(#mask-52);
+      }
+
+      .cls-343 {
+        fill: url(#Degradado_sin_nombre_150-64);
+      }
+
+      .cls-344 {
+        filter: url(#luminosity-invert);
+      }
+
+      .cls-345 {
+        mask: url(#mask-14);
+      }
+
+      .cls-346 {
+        mask: url(#mask-84);
+      }
+
+      .cls-347 {
+        mask: url(#mask-91);
+      }
+
+      .cls-348 {
+        filter: url(#luminosity-invert-123);
+      }
+
+      .cls-349 {
+        filter: url(#luminosity-invert-67);
+      }
+
+      .cls-350 {
+        mask: url(#mask-114);
+      }
+
+      .cls-351 {
+        filter: url(#luminosity-invert-97);
+      }
+
+      .cls-352 {
+        filter: url(#luminosity-invert-115);
+      }
+
+      .cls-353 {
+        mask: url(#mask-92);
+      }
+
+      .cls-13 {
+        fill: url(#Nueva_muestra_de_degradado_5-10);
+      }
+
+      .cls-354 {
+        filter: url(#luminosity-invert-28);
+      }
+
+      .cls-355 {
+        filter: url(#luminosity-invert-5);
+      }
+
+      .cls-356 {
+        fill: url(#Nueva_muestra_de_degradado_5-29);
+      }
+
+      .cls-357 {
+        mask: url(#mask-116);
+      }
+
+      .cls-358 {
+        mask: url(#mask-71);
+      }
+
+      .cls-359 {
+        fill: url(#Nueva_muestra_de_degradado_5-3);
+      }
+
+      .cls-360 {
+        fill: #00708f;
+      }
+
+      .cls-361 {
+        fill: url(#Degradado_sin_nombre_150-7);
+      }
+
+      .cls-362 {
+        fill: url(#Degradado_sin_nombre_150-25);
+      }
+
+      .cls-363 {
+        filter: url(#luminosity-invert-108);
+      }
+
+      .cls-364 {
+        mask: url(#mask-118);
+      }
+
+      .cls-365 {
+        fill: url(#Degradado_sin_nombre_150-3);
+      }
+
+      .cls-366 {
+        filter: url(#luminosity-invert-107);
+      }
+
+      .cls-367 {
+        filter: url(#luminosity-invert-44);
+      }
+
+      .cls-368 {
+        mask: url(#mask-27);
+      }
+
+      .cls-369 {
+        filter: url(#luminosity-invert-98);
+      }
+
+      .cls-370 {
+        filter: url(#luminosity-invert-72);
+      }
+
+      .cls-371 {
+        filter: url(#luminosity-invert-83);
+      }
+
+      .cls-372 {
+        mask: url(#mask-86);
+      }
+
+      .cls-373 {
+        mask: url(#mask-40);
+      }
+
+      .cls-374 {
+        fill: url(#Degradado_sin_nombre_150-47);
+      }
+
+      .cls-375 {
+        filter: url(#luminosity-invert-77);
+      }
+
+      .cls-376 {
+        fill: url(#Degradado_sin_nombre_150-21);
+      }
+
+      .cls-377 {
+        filter: url(#luminosity-invert-49);
+      }
+
+      .cls-378 {
+        mask: url(#mask-68);
+      }
+
+      .cls-379 {
+        mask: url(#mask-3);
+      }
+
+      .cls-380 {
+        mask: url(#mask-41);
+      }
+
+      .cls-381 {
+        filter: url(#luminosity-invert-76);
+      }
+
+      .cls-382 {
+        mask: url(#mask-108);
+      }
+
+      .cls-383 {
+        fill: url(#Degradado_sin_nombre_150-36);
+      }
+
+      .cls-384 {
+        mask: url(#mask-82);
+      }
+    </style>
+    <linearGradient id="Nueva_muestra_de_degradado_5" data-name="Nueva muestra de degradado 5" x1="9.25" y1="33.83" x2="35.87" y2="33.94" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#005e7c"/>
+      <stop offset=".13" stop-color="#007085"/>
+      <stop offset=".73" stop-color="#00c6b0"/>
+      <stop offset="1" stop-color="#00e8c2"/>
+    </linearGradient>
+    <filter id="outer-glow-1" x="-17" y="-12" width="63" height="71" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur" stdDeviation="7"/>
+      <feFlood flood-color="#005b74" flood-opacity=".45"/>
+      <feComposite in2="blur" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <linearGradient id="Degradado_sin_nombre_149" data-name="Degradado sin nombre 149" x1="14.5" y1="22.59" x2="14.5" y2="21.03" gradientUnits="userSpaceOnUse">
+      <stop offset=".39" stop-color="#005e7c"/>
+      <stop offset=".47" stop-color="#007085"/>
+      <stop offset=".83" stop-color="#00c6b0"/>
+      <stop offset="1" stop-color="#00e8c2"/>
+    </linearGradient>
+    <filter id="luminosity-invert" x="5" y="19" width="19" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask" x="5" y="19" width="19" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-344">
+        <image width="19" height="5" transform="translate(5 19)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAAFCAYAAACn39dKAAAACXBIWXMAAAsSAAALEgHS3X78AAAAOUlEQVQYlc3PIQ7AMAzAwGs0VJb//zE4JNrQ+EDBjIwseeF2iDgVguuVzLT3FvG9PzO6W1WB5a+bD/ukCwla5KzsAAAAAElFTkSuQmCC"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150" data-name="Degradado sin nombre 150" x1="-280.59" y1="-434.15" x2="-280.5" y2="-434.15" gradientTransform="translate(-8863.92 -5710.86) rotate(-90) scale(20.43 -20.43)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#005e7c"/>
+      <stop offset=".39" stop-color="#005e7c"/>
+      <stop offset=".46" stop-color="#006f84"/>
+      <stop offset=".83" stop-color="#00c5b0"/>
+      <stop offset="1" stop-color="#00e8c2"/>
+    </linearGradient>
+    <filter id="luminosity-invert-2" x="5" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-1" x="5" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-336">
+        <use transform="translate(5 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-2" data-name="Degradado sin nombre 150" y1="-434.16" y2="-434.16" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-3" x="5" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-2" x="5" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-54">
+        <use transform="translate(5 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-3" data-name="Degradado sin nombre 150" y1="-434.16" y2="-434.16" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-4" x="5" y="19" width="6" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-3" x="5" y="19" width="6" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-160">
+        <use transform="translate(5 19)" xlink:href="#image"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-4" data-name="Degradado sin nombre 150" y1="-434.17" y2="-434.17" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-5" x="6" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-4" x="6" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-355">
+        <use transform="translate(6 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-5" data-name="Degradado sin nombre 150" y1="-434.18" y2="-434.18" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-6" x="6" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-5" x="6" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-135">
+        <use transform="translate(6 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-6" data-name="Degradado sin nombre 150" y1="-434.19" y2="-434.19" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-7" x="6" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-6" x="6" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-205">
+        <use transform="translate(6 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-7" data-name="Degradado sin nombre 150" y1="-434.2" y2="-434.2" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-8" x="6" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-7" x="6" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-304">
+        <use transform="translate(6 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-8" data-name="Degradado sin nombre 150" y1="-434.21" y2="-434.21" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-9" x="6" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-8" x="6" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-189">
+        <use transform="translate(6 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-9" data-name="Degradado sin nombre 150" y1="-434.21" y2="-434.21" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-10" x="6" y="19" width="6" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-9" x="6" y="19" width="6" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-217">
+        <use transform="translate(6 19)" xlink:href="#image"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-10" data-name="Degradado sin nombre 150" y1="-434.22" y2="-434.22" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-11" x="7" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-10" x="7" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-254">
+        <use transform="translate(7 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-11" data-name="Degradado sin nombre 150" y1="-434.23" y2="-434.23" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-12" x="7" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-11" x="7" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-92">
+        <use transform="translate(7 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-12" data-name="Degradado sin nombre 150" y1="-434.24" y2="-434.24" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-13" x="7" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-12" x="7" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-153">
+        <use transform="translate(7 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-13" data-name="Degradado sin nombre 150" y1="-434.25" y2="-434.25" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-14" x="7" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-13" x="7" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-104">
+        <use transform="translate(7 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-14" data-name="Degradado sin nombre 150" y1="-434.25" y2="-434.25" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-15" x="7" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-14" x="7" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-151">
+        <use transform="translate(7 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-15" data-name="Degradado sin nombre 150" y1="-434.26" y2="-434.26" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-16" x="7" y="19" width="6" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-15" x="7" y="19" width="6" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-141">
+        <use transform="translate(7 19)" xlink:href="#image"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-16" data-name="Degradado sin nombre 150" y1="-434.27" y2="-434.27" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-17" x="8" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-16" x="8" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-32">
+        <use transform="translate(8 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-17" data-name="Degradado sin nombre 150" y1="-434.28" y2="-434.28" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-18" x="8" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-17" x="8" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-200">
+        <use transform="translate(8 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-18" data-name="Degradado sin nombre 150" y1="-434.29" y2="-434.29" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-19" x="8" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-18" x="8" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-332">
+        <use transform="translate(8 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-19" data-name="Degradado sin nombre 150" y1="-434.29" y2="-434.29" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-20" x="8" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-19" x="8" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-170">
+        <use transform="translate(8 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-20" data-name="Degradado sin nombre 150" y1="-434.3" y2="-434.3" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-21" x="8" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-20" x="8" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-102">
+        <use transform="translate(8 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-21" data-name="Degradado sin nombre 150" y1="-434.31" y2="-434.31" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-22" x="8" y="19" width="6" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-21" x="8" y="19" width="6" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-44">
+        <use transform="translate(8 19)" xlink:href="#image"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-22" data-name="Degradado sin nombre 150" y1="-434.32" y2="-434.32" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-23" x="9" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-22" x="9" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-261">
+        <use transform="translate(9 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-23" data-name="Degradado sin nombre 150" y1="-434.33" y2="-434.33" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-24" x="9" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-23" x="9" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-172">
+        <use transform="translate(9 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-24" data-name="Degradado sin nombre 150" y1="-434.34" y2="-434.34" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-25" x="9" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-24" x="9" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-293">
+        <use transform="translate(9 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-25" data-name="Degradado sin nombre 150" y1="-434.34" y2="-434.34" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-26" x="9" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-25" x="9" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-337">
+        <use transform="translate(9 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-26" data-name="Degradado sin nombre 150" y1="-434.35" y2="-434.35" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-27" x="9" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-26" x="9" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-177">
+        <use transform="translate(9 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-27" data-name="Degradado sin nombre 150" y1="-434.36" y2="-434.36" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-28" x="9" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-27" x="9" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-354">
+        <use transform="translate(9 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-28" data-name="Degradado sin nombre 150" y1="-434.37" y2="-434.37" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-29" x="10" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-28" x="10" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-212">
+        <use transform="translate(10 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-29" data-name="Degradado sin nombre 150" y1="-434.38" y2="-434.38" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-30" x="10" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-29" x="10" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-50">
+        <use transform="translate(10 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-30" data-name="Degradado sin nombre 150" y1="-434.38" y2="-434.38" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-31" x="10" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-30" x="10" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-168">
+        <use transform="translate(10 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-31" data-name="Degradado sin nombre 150" y1="-434.39" y2="-434.39" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-32" x="10" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-31" x="10" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-300">
+        <use transform="translate(10 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-32" data-name="Degradado sin nombre 150" y1="-434.4" y2="-434.4" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-33" x="10" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-32" x="10" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-132">
+        <use transform="translate(10 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-33" data-name="Degradado sin nombre 150" y1="-434.41" y2="-434.41" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-34" x="10" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-33" x="10" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-21">
+        <use transform="translate(10 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-34" data-name="Degradado sin nombre 150" y1="-434.42" y2="-434.42" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-35" x="11" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-34" x="11" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-106">
+        <use transform="translate(11 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-35" data-name="Degradado sin nombre 150" y1="-434.42" y2="-434.42" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-36" x="11" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-35" x="11" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-17">
+        <use transform="translate(11 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-36" data-name="Degradado sin nombre 150" y1="-434.43" y2="-434.43" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-37" x="11" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-36" x="11" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-299">
+        <use transform="translate(11 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-37" data-name="Degradado sin nombre 150" y1="-434.44" y2="-434.44" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-38" x="11" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-37" x="11" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-282">
+        <use transform="translate(11 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-38" data-name="Degradado sin nombre 150" y1="-434.45" y2="-434.45" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-39" x="11" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-38" x="11" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-203">
+        <use transform="translate(11 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-39" data-name="Degradado sin nombre 150" y1="-434.46" y2="-434.46" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-40" x="11" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-39" x="11" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-155">
+        <use transform="translate(11 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-40" data-name="Degradado sin nombre 150" y1="-434.47" y2="-434.47" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-41" x="12" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-40" x="12" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-41">
+        <use transform="translate(12 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-41" data-name="Degradado sin nombre 150" y1="-434.47" y2="-434.47" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-42" x="12" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-41" x="12" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-198">
+        <use transform="translate(12 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-42" data-name="Degradado sin nombre 150" y1="-434.48" y2="-434.48" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-43" x="12" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-42" x="12" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-210">
+        <use transform="translate(12 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-43" data-name="Degradado sin nombre 150" y1="-434.49" y2="-434.49" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-44" x="12" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-43" x="12" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-367">
+        <use transform="translate(12 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-44" data-name="Degradado sin nombre 150" y1="-434.5" y2="-434.5" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-45" x="12" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-44" x="12" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-178">
+        <use transform="translate(12 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-45" data-name="Degradado sin nombre 150" y1="-434.51" y2="-434.51" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-46" x="12" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-45" x="12" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-81">
+        <use transform="translate(12 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-46" data-name="Degradado sin nombre 150" y1="-434.51" y2="-434.51" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-47" x="13" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-46" x="13" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-194">
+        <use transform="translate(13 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-47" data-name="Degradado sin nombre 150" y1="-434.52" y2="-434.52" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-48" x="13" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-47" x="13" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-283">
+        <use transform="translate(13 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-48" data-name="Degradado sin nombre 150" y1="-434.53" y2="-434.53" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-49" x="13" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-48" x="13" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-377">
+        <use transform="translate(13 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-49" data-name="Degradado sin nombre 150" y1="-434.54" y2="-434.54" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-50" x="13" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-49" x="13" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-230">
+        <use transform="translate(13 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-50" data-name="Degradado sin nombre 150" y1="-434.55" y2="-434.55" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-51" x="13" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-50" x="13" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-257">
+        <use transform="translate(13 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-51" data-name="Degradado sin nombre 150" y1="-434.55" y2="-434.55" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-52" x="13" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-51" x="13" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-89">
+        <use transform="translate(13 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-52" data-name="Degradado sin nombre 150" y1="-434.56" y2="-434.56" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-53" x="14" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-52" x="14" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-137">
+        <use transform="translate(14 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-53" data-name="Degradado sin nombre 150" y1="-434.57" y2="-434.57" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-54" x="14" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-53" x="14" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-59">
+        <use transform="translate(14 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-54" data-name="Degradado sin nombre 150" y1="-434.58" y2="-434.58" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-55" x="14" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-54" x="14" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-192">
+        <use transform="translate(14 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-55" data-name="Degradado sin nombre 150" y1="-434.59" y2="-434.59" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-56" x="14" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-55" x="14" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-190">
+        <use transform="translate(14 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-56" data-name="Degradado sin nombre 150" y1="-434.6" y2="-434.6" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-57" x="14" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-56" x="14" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-133">
+        <use transform="translate(14 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-57" data-name="Degradado sin nombre 150" y1="-434.6" y2="-434.6" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-58" x="14" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-57" x="14" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-88">
+        <use transform="translate(14 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-58" data-name="Degradado sin nombre 150" y1="-434.61" y2="-434.61" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-59" x="15" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-58" x="15" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-69">
+        <use transform="translate(15 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-59" data-name="Degradado sin nombre 150" y1="-434.62" y2="-434.62" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-60" x="15" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-59" x="15" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-326">
+        <use transform="translate(15 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-60" data-name="Degradado sin nombre 150" y1="-434.63" y2="-434.63" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-61" x="15" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-60" x="15" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-221">
+        <use transform="translate(15 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-61" data-name="Degradado sin nombre 150" y1="-434.64" y2="-434.64" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-62" x="15" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-61" x="15" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-18">
+        <use transform="translate(15 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-62" data-name="Degradado sin nombre 150" y1="-434.64" y2="-434.64" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-63" x="15" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-62" x="15" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-150">
+        <use transform="translate(15 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-63" data-name="Degradado sin nombre 150" y1="-434.65" y2="-434.65" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-64" x="15" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-63" x="15" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-157">
+        <use transform="translate(15 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-64" data-name="Degradado sin nombre 150" y1="-434.66" y2="-434.66" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-65" x="16" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-64" x="16" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-122">
+        <use transform="translate(16 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-65" data-name="Degradado sin nombre 150" y1="-434.67" y2="-434.67" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-66" x="16" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-65" x="16" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-105">
+        <use transform="translate(16 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-66" data-name="Degradado sin nombre 150" y1="-434.68" y2="-434.68" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-67" x="16" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-66" x="16" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-349">
+        <use transform="translate(16 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-67" data-name="Degradado sin nombre 150" y1="-434.68" y2="-434.68" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-68" x="16" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-67" x="16" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-62">
+        <use transform="translate(16 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-68" data-name="Degradado sin nombre 150" y1="-434.69" y2="-434.69" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-69" x="16" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-68" x="16" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-56">
+        <use transform="translate(16 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-69" data-name="Degradado sin nombre 150" y1="-434.7" y2="-434.7" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-70" x="16" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-69" x="16" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-191">
+        <use transform="translate(16 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-70" data-name="Degradado sin nombre 150" y1="-434.71" y2="-434.71" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-71" x="17" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-70" x="17" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-228">
+        <use transform="translate(17 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-71" data-name="Degradado sin nombre 150" y1="-434.72" y2="-434.72" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-72" x="17" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-71" x="17" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-370">
+        <use transform="translate(17 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-72" data-name="Degradado sin nombre 150" y1="-434.72" y2="-434.72" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-73" x="17" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-72" x="17" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-156">
+        <use transform="translate(17 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-73" data-name="Degradado sin nombre 150" y1="-434.73" y2="-434.73" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-74" x="17" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-73" x="17" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-85">
+        <use transform="translate(17 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-74" data-name="Degradado sin nombre 150" y1="-434.74" y2="-434.74" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-75" x="17" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-74" x="17" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-225">
+        <use transform="translate(17 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-75" data-name="Degradado sin nombre 150" y1="-434.75" y2="-434.75" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-76" x="17" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-75" x="17" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-381">
+        <use transform="translate(17 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-76" data-name="Degradado sin nombre 150" y1="-434.76" y2="-434.76" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-77" x="18" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-76" x="18" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-375">
+        <use transform="translate(18 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-77" data-name="Degradado sin nombre 150" y1="-434.77" y2="-434.77" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-78" x="18" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-77" x="18" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-64">
+        <use transform="translate(18 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-78" data-name="Degradado sin nombre 150" y1="-434.77" y2="-434.77" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-79" x="18" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-78" x="18" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-53">
+        <use transform="translate(18 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-79" data-name="Degradado sin nombre 150" y1="-434.78" y2="-434.78" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-80" x="18" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-79" x="18" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-126">
+        <use transform="translate(18 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-80" data-name="Degradado sin nombre 150" y1="-434.79" y2="-434.79" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-81" x="18" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-80" x="18" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-333">
+        <use transform="translate(18 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-81" data-name="Degradado sin nombre 150" y1="-434.8" y2="-434.8" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-82" x="18" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-81" x="18" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-250">
+        <use transform="translate(18 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-82" data-name="Degradado sin nombre 150" y1="-434.81" y2="-434.81" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-83" x="19" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-82" x="19" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-371">
+        <image width="5" height="5" transform="translate(19 19)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAAFCAYAAACNbyblAAAACXBIWXMAAAsSAAALEgHS3X78AAAAIUlEQVQImWNkYGD4z4AGmNAF4IIpKSkMqampcEFGorUDAA5XBGLULi/qAAAAAElFTkSuQmCC"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-83" data-name="Degradado sin nombre 150" y1="-434.81" y2="-434.81" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-84" x="19" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-83" x="19" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-239">
+        <use transform="translate(19 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_150-84" data-name="Degradado sin nombre 150" y1="-434.82" y2="-434.82" xlink:href="#Degradado_sin_nombre_150"/>
+    <filter id="luminosity-invert-85" x="19" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-84" x="19" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-237">
+        <use transform="translate(19 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-2" data-name="Nueva muestra de degradado 5" x1="14.14" y1="5.97" x2="14.88" y2="5.94" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-86" x="12" y="3" width="5" height="6" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-85" x="12" y="3" width="5" height="6" maskUnits="userSpaceOnUse">
+      <g class="cls-288">
+        <image width="5" height="6" transform="translate(12 3)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAAGCAYAAAAL+1RLAAAACXBIWXMAAAsSAAALEgHS3X78AAAAHUlEQVQImWNkYGD4z4AGmNAFUASZmBDyjKRrRwYAuToCD1ORQ+UAAAAASUVORK5CYII="/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-3" data-name="Nueva muestra de degradado 5" x1="13.86" y1="4.31" x2="15.12" y2="4.26" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-87" x="11" y="0" width="7" height="9" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-86" x="11" y="0" width="7" height="9" maskUnits="userSpaceOnUse">
+      <g class="cls-19">
+        <image width="7" height="9" transform="translate(11)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAJCAYAAAD+WDajAAAACXBIWXMAAAsSAAALEgHS3X78AAAAOElEQVQYlWNkYGD4z4ADMOGSQJHk4uJi4OTkxC7Jzs7OwMHBQbyxLDDGz58/Gf7/R3UbI+WuxQYACsgIXwCbOcEAAAAASUVORK5CYII="/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-4" data-name="Nueva muestra de degradado 5" x1="13.86" y1="-2636.38" x2="15.13" y2="-2636.44" gradientTransform="translate(0 -51.41) scale(1 -.02)" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <linearGradient id="Nueva_muestra_de_degradado_5-5" data-name="Nueva muestra de degradado 5" x1="13.86" y1="-2498.76" x2="15.13" y2="-2498.81" gradientTransform="translate(0 -51.41) scale(1 -.02)" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <linearGradient id="Nueva_muestra_de_degradado_5-6" data-name="Nueva muestra de degradado 5" x1="14" y1="4.28" x2="14.26" y2="4.27" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <linearGradient id="Nueva_muestra_de_degradado_5-7" data-name="Nueva muestra de degradado 5" x1="14.19" y1="4.28" x2="14.45" y2="4.27" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <linearGradient id="Nueva_muestra_de_degradado_5-8" data-name="Nueva muestra de degradado 5" x1="14.37" y1="4.28" x2="14.63" y2="4.27" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <linearGradient id="Nueva_muestra_de_degradado_5-9" data-name="Nueva muestra de degradado 5" x1="14.56" y1="4.28" x2="14.82" y2="4.27" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <linearGradient id="Nueva_muestra_de_degradado_5-10" data-name="Nueva muestra de degradado 5" x1="14.74" y1="4.28" x2="15" y2="4.27" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <linearGradient id="Degradado_sin_nombre_148" data-name="Degradado sin nombre 148" x1="14.5" y1="6.42" x2="14.5" y2="12.62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00e8c2"/>
+      <stop offset=".28" stop-color="#00c5b0"/>
+      <stop offset=".89" stop-color="#006f84"/>
+      <stop offset="1" stop-color="#005e7c"/>
+    </linearGradient>
+    <filter id="luminosity-invert-88" x="9" y="4" width="11" height="12" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-87" x="9" y="4" width="11" height="12" maskUnits="userSpaceOnUse">
+      <g class="cls-28">
+        <image width="11" height="12" transform="translate(9 4)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAMCAYAAAC0qUeeAAAACXBIWXMAAAsSAAALEgHS3X78AAAAnUlEQVQokZWRQQqEMAxFn4O00C4LegPJovc/SRdeQlfdBCqdlcWOi9FAIIHHz+dnACoP6/MUBBivi4hgrUVV8d6jqqSU7soiwjRNHMfBuq6oKiEEYox32FrLvu9NKaXEtm0YYzorFagiUs/52suytLkpe++7k6c159zdxq9HEWGeZ0opDR645BxjxBhDzhnnHKWULo0O/levnvIK/gIHgj4XXfC4VAAAAABJRU5ErkJggg=="/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-11" data-name="Nueva muestra de degradado 5" x1="13.95" y1="-.46" x2="14.33" y2="-.48" gradientTransform="translate(-6.44 32.2) rotate(17.24)" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-89" x="4" y="33" width="6" height="6" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-88" x="4" y="33" width="6" height="6" maskUnits="userSpaceOnUse">
+      <g class="cls-232">
+        <use transform="translate(4 33)" xlink:href="#image-2"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-12" data-name="Nueva muestra de degradado 5" x1="11.6" y1="-13.37" x2="14.92" y2="-13.52" gradientTransform="translate(-6.44 32.2) rotate(17.24)" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-90" x="4" y="9" width="13" height="29" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-89" x="4" y="9" width="13" height="29" maskUnits="userSpaceOnUse">
+      <g class="cls-258">
+        <image width="13" height="29" transform="translate(4 9)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA0AAAAdCAYAAABxPebnAAAACXBIWXMAAAsSAAALEgHS3X78AAAAw0lEQVQ4jb3URxbDMAgE0KHo/gc2iKxIXFTwJqz1rQHxTAACL4vfghJiZjBfjy2RiKC1BhGpI2aGqkJEQER1RESICET85rVE+fUzWCJVhaoiItB7r6Fs3t1hZjWU0e63TFFObBRtinJqo2hbdJ/aFOXUeu9w9xrK159FGyIiuqzMFqkqWmvLfoaImZf9PFDGMrNpPxeU0YDxFgxR7tou2iNeROA4jmW0C8o920V7IHffRnsgMyshPaNqfVGllyzCv37LH1oMd0oKlabKAAAAAElFTkSuQmCC"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-13" data-name="Nueva muestra de degradado 5" x1="12.01" y1="-13.37" x2="14.51" y2="-13.47" gradientTransform="translate(-6.44 32.2) rotate(17.24)" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-91" x="4" y="9" width="12" height="28" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-90" x="4" y="9" width="12" height="28" maskUnits="userSpaceOnUse">
+      <g class="cls-277">
+        <image width="12" height="28" transform="translate(4 9)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAcCAYAAABVo158AAAACXBIWXMAAAsSAAALEgHS3X78AAAAnUlEQVQ4jcXUORLEMAhE0Rbt+98YmAgvGiRwZEUO9FRfS3kAcLwY8mZyC4gIxhg9ICIgCZFrWgkAwP3aZpnk7jCzGswpJYiN3nNK4O5Q1RqQPEEraZWzBVlOCkiCZLZODrKj3ILov1/WEsRlmVna/wfiZWans0ya304JVHWZ8wDRv8t5gGhvAwDb04lxxEe1cgo66EzqgoHPf2Tz+AHPNVZC8nIfAAAAAABJRU5ErkJggg=="/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-14" data-name="Nueva muestra de degradado 5" x1="-97.27" y1="34.04" x2="-96.89" y2="34.03" gradientTransform="translate(-81 32.2) rotate(162.76) scale(1 -1)" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-92" x="19" y="33" width="6" height="6" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-91" x="19" y="33" width="6" height="6" maskUnits="userSpaceOnUse">
+      <g class="cls-166">
+        <use transform="translate(19 33)" xlink:href="#image-2"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-15" data-name="Nueva muestra de degradado 5" x1="-99.61" y1="21.13" x2="-96.3" y2="20.99" gradientTransform="translate(-81 32.2) rotate(162.76) scale(1 -1)" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-93" x="12" y="9" width="13" height="29" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-92" x="12" y="9" width="13" height="29" maskUnits="userSpaceOnUse">
+      <g class="cls-165">
+        <image width="13" height="29" transform="translate(12 9)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA0AAAAdCAYAAABxPebnAAAACXBIWXMAAAsSAAALEgHS3X78AAAAvklEQVQ4jb2UQRLDMAgDBSH/f3Bk6KVk6iSmdg/l7EUajbAACCyOrgIdpKpQndvRQWaGbdvWoRm184WIQFXXlCICqop932Fmc5C7w90hIl/VTogkSCIiICIl1PkguRZEQjMWb2szkGUo45+G3B0RATMbRn+DSKK1VloceqgsltCoHY9QRp8lnoaO4xi2Y2gvU3yyOIRaa6fSNcUhVFks25nnEtF/WF+hTPJzyhMlCRG5KdV3/Va7zk+Q4F/f8gsdn3FphI/lYQAAAABJRU5ErkJggg=="/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-16" data-name="Nueva muestra de degradado 5" x1="-99.21" y1="21.11" x2="-96.71" y2="21.01" gradientTransform="translate(-81 32.2) rotate(162.76) scale(1 -1)" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-94" x="13" y="9" width="12" height="28" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-93" x="13" y="9" width="12" height="28" maskUnits="userSpaceOnUse">
+      <g class="cls-275">
+        <image width="12" height="28" transform="translate(13 9)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAcCAYAAABVo158AAAACXBIWXMAAAsSAAALEgHS3X78AAAAmklEQVQ4jZWUSw6AMAhEZ6j3vzHiwmDsDwpL05d5TFUCMBRGKoc7gCRIngMiApE88PonlJQcaq2dAfd9H+3RAQ4dKwHv8pFWB5i9dxildICqplqTkpmFbS2BSOsaH6hqTSmbLbCrdwn44iu1JRDVu1Xa1RsCwFzvVOtfq6T0HRi+xBAws2+XVMm1HPQhkv8SyQ4ovxppwjjlhAdd4T9fEJ3GQwAAAABJRU5ErkJggg=="/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-17" data-name="Nueva muestra de degradado 5" x1="14.02" y1="21.36" x2="15" y2="21.32" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-95" x="12" y="16" width="5" height="10" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-94" x="12" y="16" width="5" height="10" maskUnits="userSpaceOnUse">
+      <g class="cls-154">
+        <image width="5" height="10" transform="translate(12 16)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAAKCAYAAAB8OZQwAAAACXBIWXMAAAsSAAALEgHS3X78AAAAKklEQVQImWNkYGD4z4AGmNAFUARZWFgwBRkZGYkUxGrm////8QsyEu1OAIHoCB0US53vAAAAAElFTkSuQmCC"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-18" data-name="Nueva muestra de degradado 5" x1="14.04" y1="19.03" x2="14.95" y2="18.99" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-96" x="12" y="16" width="5" height="6" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-95" x="12" y="16" width="5" height="6" maskUnits="userSpaceOnUse">
+      <g class="cls-330">
+        <use transform="translate(12 16)" xlink:href="#image-3"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-19" data-name="Nueva muestra de degradado 5" x1="14.04" y1="19.22" x2="14.95" y2="19.18" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-97" x="12" y="17" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-96" x="12" y="17" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-351">
+        <use transform="translate(12 17)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-20" data-name="Nueva muestra de degradado 5" x1="14.04" y1="19.41" x2="14.95" y2="19.38" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-98" x="12" y="17" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-97" x="12" y="17" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-369">
+        <use transform="translate(12 17)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-21" data-name="Nueva muestra de degradado 5" x1="14.04" y1="19.61" x2="14.95" y2="19.57" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-99" x="12" y="17" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-98" x="12" y="17" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-206">
+        <use transform="translate(12 17)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-22" data-name="Nueva muestra de degradado 5" x1="14.04" y1="19.8" x2="14.95" y2="19.76" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-100" x="12" y="17" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-99" x="12" y="17" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-113">
+        <use transform="translate(12 17)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-23" data-name="Nueva muestra de degradado 5" x1="14.04" y1="20" x2="14.95" y2="19.96" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-101" x="12" y="17" width="5" height="6" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-100" x="12" y="17" width="5" height="6" maskUnits="userSpaceOnUse">
+      <g class="cls-171">
+        <use transform="translate(12 17)" xlink:href="#image-3"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-24" data-name="Nueva muestra de degradado 5" x1="14.04" y1="20.19" x2="14.95" y2="20.15" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-102" x="12" y="18" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-101" x="12" y="18" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-316">
+        <use transform="translate(12 18)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-25" data-name="Nueva muestra de degradado 5" x1="14.04" y1="20.39" x2="14.95" y2="20.35" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-103" x="12" y="18" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-102" x="12" y="18" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-267">
+        <use transform="translate(12 18)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-26" data-name="Nueva muestra de degradado 5" x1="14.04" y1="20.58" x2="14.95" y2="20.54" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-104" x="12" y="18" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-103" x="12" y="18" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-184">
+        <use transform="translate(12 18)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-27" data-name="Nueva muestra de degradado 5" x1="14.04" y1="20.78" x2="14.95" y2="20.74" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-105" x="12" y="18" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-104" x="12" y="18" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-287">
+        <use transform="translate(12 18)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-28" data-name="Nueva muestra de degradado 5" x1="14.04" y1="20.97" x2="14.95" y2="20.93" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-106" x="12" y="18" width="5" height="6" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-105" x="12" y="18" width="5" height="6" maskUnits="userSpaceOnUse">
+      <g class="cls-101">
+        <use transform="translate(12 18)" xlink:href="#image-3"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-29" data-name="Nueva muestra de degradado 5" x1="14.04" y1="21.17" x2="14.95" y2="21.13" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-107" x="12" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-106" x="12" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-366">
+        <use transform="translate(12 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-30" data-name="Nueva muestra de degradado 5" x1="14.04" y1="21.36" x2="14.95" y2="21.32" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-108" x="12" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-107" x="12" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-363">
+        <use transform="translate(12 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-31" data-name="Nueva muestra de degradado 5" x1="14.04" y1="21.55" x2="14.95" y2="21.52" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-109" x="12" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-108" x="12" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-247">
+        <use transform="translate(12 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-32" data-name="Nueva muestra de degradado 5" x1="14.04" y1="21.75" x2="14.95" y2="21.71" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-110" x="12" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-109" x="12" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-73">
+        <use transform="translate(12 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-33" data-name="Nueva muestra de degradado 5" x1="14.04" y1="21.94" x2="14.95" y2="21.9" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-111" x="12" y="19" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-110" x="12" y="19" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-60">
+        <use transform="translate(12 19)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-34" data-name="Nueva muestra de degradado 5" x1="14.04" y1="22.14" x2="14.95" y2="22.1" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-112" x="12" y="20" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-111" x="12" y="20" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-47">
+        <use transform="translate(12 20)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-35" data-name="Nueva muestra de degradado 5" x1="14.04" y1="22.33" x2="14.95" y2="22.29" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-113" x="12" y="20" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-112" x="12" y="20" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-183">
+        <use transform="translate(12 20)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-36" data-name="Nueva muestra de degradado 5" x1="14.04" y1="22.53" x2="14.95" y2="22.49" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-114" x="12" y="20" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-113" x="12" y="20" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-328">
+        <use transform="translate(12 20)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-37" data-name="Nueva muestra de degradado 5" x1="14.04" y1="22.72" x2="14.95" y2="22.68" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-115" x="12" y="20" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-114" x="12" y="20" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-352">
+        <use transform="translate(12 20)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-38" data-name="Nueva muestra de degradado 5" x1="14.04" y1="22.92" x2="14.95" y2="22.88" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-116" x="12" y="20" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-115" x="12" y="20" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-294">
+        <use transform="translate(12 20)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-39" data-name="Nueva muestra de degradado 5" x1="14.04" y1="23.11" x2="14.95" y2="23.07" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-117" x="12" y="21" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-116" x="12" y="21" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-227">
+        <use transform="translate(12 21)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-40" data-name="Nueva muestra de degradado 5" x1="14.04" y1="23.31" x2="14.95" y2="23.27" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-118" x="12" y="21" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-117" x="12" y="21" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-84">
+        <use transform="translate(12 21)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-41" data-name="Nueva muestra de degradado 5" x1="14.04" y1="23.5" x2="14.95" y2="23.46" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-119" x="12" y="21" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-118" x="12" y="21" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-181">
+        <use transform="translate(12 21)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-42" data-name="Nueva muestra de degradado 5" x1="14.04" y1="23.69" x2="14.95" y2="23.66" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-120" x="12" y="21" width="5" height="5" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-119" x="12" y="21" width="5" height="5" maskUnits="userSpaceOnUse">
+      <g class="cls-46">
+        <use transform="translate(12 21)" xlink:href="#image-4"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-43" data-name="Nueva muestra de degradado 5" x1="13.41" y1="12.64" x2="15.58" y2="13.21" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="luminosity-invert-121" x="11" y="9" width="7" height="7" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-120" x="11" y="9" width="7" height="7" maskUnits="userSpaceOnUse">
+      <g class="cls-289">
+        <image width="7" height="7" transform="translate(11 9)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAHCAYAAADEUlfTAAAACXBIWXMAAAsSAAALEgHS3X78AAAARUlEQVQImWNkYGD4z4ADMOGSYGBgYGCBMdTU1Bh4eXkZPn78yHDnzh1UnYyMjAxsbGwMzMzMKLr/w7C0tPR/ZD4j2Q4CAAjPD3NqUZ8HAAAAAElFTkSuQmCC"/>
+      </g>
+    </mask>
+    <linearGradient id="Nueva_muestra_de_degradado_5-44" data-name="Nueva muestra de degradado 5" x1="-164.53" y1="-109.59" x2="-152.08" y2="-106.3" xlink:href="#Nueva_muestra_de_degradado_5"/>
+    <filter id="outer-glow-2" x="4" y="3" width="21" height="20" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur-2" stdDeviation="3"/>
+      <feFlood flood-color="#005b74" flood-opacity=".75"/>
+      <feComposite in2="blur-2" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <radialGradient id="Degradado_sin_nombre_154" data-name="Degradado sin nombre 154" cx="7.51" cy="21.16" fx="7.51" fy="21.16" r=".81" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00e8c2"/>
+      <stop offset=".24" stop-color="#00c5b0"/>
+      <stop offset=".76" stop-color="#006f84"/>
+      <stop offset=".86" stop-color="#005e7c"/>
+    </radialGradient>
+    <filter id="luminosity-invert-122" x="4" y="18" width="6" height="6" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-121" x="4" y="18" width="6" height="6" maskUnits="userSpaceOnUse">
+      <g class="cls-31">
+        <image width="6" height="6" transform="translate(4 18)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAYAAAAGCAYAAADgzO9IAAAACXBIWXMAAAsSAAALEgHS3X78AAAAHklEQVQImWNkYGD4z4AFMGETRJFgYkJVw0i+UegAAN4SAg8ru5ADAAAAAElFTkSuQmCC"/>
+      </g>
+    </mask>
+    <radialGradient id="Degradado_sin_nombre_154-2" data-name="Degradado sin nombre 154" cx="21.65" fx="21.65" r=".81" xlink:href="#Degradado_sin_nombre_154"/>
+    <filter id="luminosity-invert-123" x="19" y="18" width="6" height="6" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feColorMatrix result="cm" values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0"/>
+    </filter>
+    <mask id="mask-122" x="19" y="18" width="6" height="6" maskUnits="userSpaceOnUse">
+      <g class="cls-348">
+        <image width="6" height="6" transform="translate(19 18)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAYAAAAGCAYAAADgzO9IAAAACXBIWXMAAAsSAAALEgHS3X78AAAAI0lEQVQImWNkYGD4z4AFMGEThEswMzMzMDMzo0gwkmcUNgAA4m4CG0QrfHQAAAAASUVORK5CYII="/>
+      </g>
+    </mask>
+    <linearGradient id="Degradado_sin_nombre_166" data-name="Degradado sin nombre 166" x1="14.5" y1="9.49" x2="14.5" y2="34.71" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".27" stop-color="#ffdcf9"/>
+      <stop offset=".87" stop-color="#ff86ec"/>
+      <stop offset="1" stop-color="#ff72ea"/>
+    </linearGradient>
+    <image id="image" width="6" height="5" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAYAAAAFCAYAAABmWJ3mAAAACXBIWXMAAAsSAAALEgHS3X78AAAAHUlEQVQImWNkYGD4z4AFMGETRJHw9PREkWAk2SgA4LAC4ksluu8AAAAASUVORK5CYII="/>
+    <image id="image-2" width="6" height="6" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAYAAAAGCAYAAADgzO9IAAAACXBIWXMAAAsSAAALEgHS3X78AAAAIklEQVQImWNkYGD4z4AFMGETRJFISUnBLsHIyIgiwUiyHQAtcgM4axma8gAAAABJRU5ErkJggg=="/>
+    <image id="image-3" width="5" height="6" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAAGCAYAAAAL+1RLAAAACXBIWXMAAAsSAAALEgHS3X78AAAAHklEQVQImWNkYGD4z4AGmNAFUAQ9PT3hgoyka0cGAPbMAuRQpbhgAAAAAElFTkSuQmCC"/>
+    <image id="image-4" width="5" height="5" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAAFCAYAAACNbyblAAAACXBIWXMAAAsSAAALEgHS3X78AAAAHUlEQVQImWNkYGD4z4AGmNAFUAQ9PT3hgoxEawcAuhgC4oirvfMAAAAASUVORK5CYII="/>
+  </defs>
+  <g class="cls-174">
+    <g id="Layer_1" data-name="Layer 1">
+      <g>
+        <g class="cls-10">
+          <path class="cls-123" d="M6.99,36.46c0-.36.11-.72.3-1.03.19-.31.43-.58.7-.82l.21-.18.22-.16c.07-.06.15-.11.22-.15l.23-.15c.31-.19.62-.36.95-.52,1.31-.62,2.7-1.02,4.1-1.34,1.41-.31,2.83-.53,4.27-.67,1.43-.14,2.88-.21,4.32-.21,1.44,0,2.88.07,4.32.21,1.43.14,2.86.36,4.27.67,1.4.32,2.8.73,4.1,1.34.33.15.64.33.95.52l.23.15c.08.05.15.1.22.15l.22.16.21.18c.27.24.51.51.7.82.19.31.3.66.3,1.03,0-.36-.12-.71-.31-1.02-.19-.31-.44-.57-.71-.81l-.21-.17-.22-.16c-.07-.05-.15-.1-.22-.15l-.23-.15c-.31-.18-.63-.35-.95-.5-1.3-.61-2.69-1.01-4.1-1.32-2.81-.61-5.7-.84-8.57-.84-1.44,0-2.88.06-4.31.19-1.43.13-2.86.34-4.26.65-1.4.31-2.79.71-4.1,1.32-.33.15-.64.32-.95.5l-.23.15c-.08.05-.15.1-.22.15l-.22.16-.21.17c-.27.24-.52.5-.71.81-.19.3-.31.66-.31,1.02Z"/>
+        </g>
+        <path class="cls-5" d="M7.42,37.5l4.66-14.93h4.85l4.66,14.93h3.32l-8.75-28.01h-3.32l-8.75,28.01h3.32ZM14.51,14.8l1.7,5.44h-3.4l1.7-5.44Z"/>
+        <g>
+          <g>
+            <g>
+              <rect class="cls-72" x="7.5" y="21.12" width="14.01" height=".39"/>
+              <g class="cls-94">
+                <g class="cls-12">
+                  <rect class="cls-360" x="7.5" y="21.12" width="14.01" height=".39"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-40" d="M7.66,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-51">
+                <g class="cls-12">
+                  <path class="cls-360" d="M7.66,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-43" d="M7.82,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-145">
+                <g class="cls-12">
+                  <path class="cls-360" d="M7.82,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-365" d="M7.99,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-379">
+                <g class="cls-12">
+                  <path class="cls-360" d="M7.99,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-38" d="M8.15,21.55h-.02s-.02-.02-.03-.03v-.4l.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-324">
+                <g class="cls-12">
+                  <path class="cls-360" d="M8.15,21.55h-.02s-.02-.02-.03-.03v-.4l.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-222" d="M8.32,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+              <g class="cls-33">
+                <g class="cls-12">
+                  <path class="cls-360" d="M8.32,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-129" d="M8.49,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-80">
+                <g class="cls-12">
+                  <path class="cls-360" d="M8.49,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-361" d="M8.65,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-86">
+                <g class="cls-12">
+                  <path class="cls-360" d="M8.65,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-269" d="M8.82,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+              <g class="cls-138">
+                <g class="cls-12">
+                  <path class="cls-360" d="M8.82,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-75" d="M8.98,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-152">
+                <g class="cls-12">
+                  <path class="cls-360" d="M8.98,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-199" d="M9.15,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-78">
+                <g class="cls-12">
+                  <path class="cls-360" d="M9.15,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-209" d="M9.32,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-290">
+                <g class="cls-12">
+                  <path class="cls-360" d="M9.32,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-29" d="M9.48,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-302">
+                <g class="cls-12">
+                  <path class="cls-360" d="M9.48,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-208" d="M9.65,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-35">
+                <g class="cls-12">
+                  <path class="cls-360" d="M9.65,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-117" d="M9.81,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-345">
+                <g class="cls-12">
+                  <path class="cls-360" d="M9.81,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-127" d="M9.98,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-26">
+                <g class="cls-12">
+                  <path class="cls-360" d="M9.98,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-96" d="M10.14,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+              <g class="cls-238">
+                <g class="cls-12">
+                  <path class="cls-360" d="M10.14,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-134" d="M10.31,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-93">
+                <g class="cls-12">
+                  <path class="cls-360" d="M10.31,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-248" d="M10.48,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-87">
+                <g class="cls-12">
+                  <path class="cls-360" d="M10.48,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-223" d="M10.64,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+              <g class="cls-246">
+                <g class="cls-12">
+                  <path class="cls-360" d="M10.64,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-265" d="M10.81,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-116">
+                <g class="cls-12">
+                  <path class="cls-360" d="M10.81,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-376" d="M10.97,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-173">
+                <g class="cls-12">
+                  <path class="cls-360" d="M10.97,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-16" d="M11.14,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+              <g class="cls-315">
+                <g class="cls-12">
+                  <path class="cls-360" d="M11.14,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-311" d="M11.31,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-201">
+                <g class="cls-12">
+                  <path class="cls-360" d="M11.31,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-90" d="M11.47,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-229">
+                <g class="cls-12">
+                  <path class="cls-360" d="M11.47,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-362" d="M11.64,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-270">
+                <g class="cls-12">
+                  <path class="cls-360" d="M11.64,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-65" d="M11.8,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-215">
+                <g class="cls-12">
+                  <path class="cls-360" d="M11.8,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-338" d="M11.97,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-368">
+                <g class="cls-12">
+                  <path class="cls-360" d="M11.97,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-231" d="M12.13,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-195">
+                <g class="cls-12">
+                  <path class="cls-360" d="M12.13,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-242" d="M12.3,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+              <g class="cls-276">
+                <g class="cls-12">
+                  <path class="cls-360" d="M12.3,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-55" d="M12.47,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+              <g class="cls-107">
+                <g class="cls-12">
+                  <path class="cls-360" d="M12.47,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-264" d="M12.63,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-149">
+                <g class="cls-12">
+                  <path class="cls-360" d="M12.63,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-100" d="M12.8,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-243">
+                <g class="cls-12">
+                  <path class="cls-360" d="M12.8,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-234" d="M12.96,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+              <g class="cls-263">
+                <g class="cls-12">
+                  <path class="cls-360" d="M12.96,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-109" d="M13.13,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-213">
+                <g class="cls-12">
+                  <path class="cls-360" d="M13.13,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-14" d="M13.3,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-20">
+                <g class="cls-12">
+                  <path class="cls-360" d="M13.3,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-383" d="M13.46,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-140">
+                <g class="cls-12">
+                  <path class="cls-360" d="M13.46,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-240" d="M13.63,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+              <g class="cls-110">
+                <g class="cls-12">
+                  <path class="cls-360" d="M13.63,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-23" d="M13.79,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-118">
+                <g class="cls-12">
+                  <path class="cls-360" d="M13.79,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-259" d="M13.96,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-204">
+                <g class="cls-12">
+                  <path class="cls-360" d="M13.96,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-211" d="M14.12,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-373">
+                <g class="cls-12">
+                  <path class="cls-360" d="M14.12,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-139" d="M14.29,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+              <g class="cls-380">
+                <g class="cls-12">
+                  <path class="cls-360" d="M14.29,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-323" d="M14.46,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-197">
+                <g class="cls-12">
+                  <path class="cls-360" d="M14.46,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-273" d="M14.62,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-176">
+                <g class="cls-12">
+                  <path class="cls-360" d="M14.62,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-30" d="M14.79,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+              <g class="cls-303">
+                <g class="cls-12">
+                  <path class="cls-360" d="M14.79,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-271" d="M14.95,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-319">
+                <g class="cls-12">
+                  <path class="cls-360" d="M14.95,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-318" d="M15.12,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-79">
+                <g class="cls-12">
+                  <path class="cls-360" d="M15.12,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-374" d="M15.29,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+              <g class="cls-196">
+                <g class="cls-12">
+                  <path class="cls-360" d="M15.29,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-68" d="M15.45,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-291">
+                <g class="cls-12">
+                  <path class="cls-360" d="M15.45,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-186" d="M15.62,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-284">
+                <g class="cls-12">
+                  <path class="cls-360" d="M15.62,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-298" d="M15.78,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-136">
+                <g class="cls-12">
+                  <path class="cls-360" d="M15.78,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-143" d="M15.95,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-256">
+                <g class="cls-12">
+                  <path class="cls-360" d="M15.95,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-249" d="M16.11,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-342">
+                <g class="cls-12">
+                  <path class="cls-360" d="M16.11,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-2" d="M16.28,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-207">
+                <g class="cls-12">
+                  <path class="cls-360" d="M16.28,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-103" d="M16.45,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-226">
+                <g class="cls-12">
+                  <path class="cls-360" d="M16.45,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-331" d="M16.61,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+              <g class="cls-218">
+                <g class="cls-12">
+                  <path class="cls-360" d="M16.61,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-216" d="M16.78,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-52">
+                <g class="cls-12">
+                  <path class="cls-360" d="M16.78,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-169" d="M16.94,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-147">
+                <g class="cls-12">
+                  <path class="cls-360" d="M16.94,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-297" d="M17.11,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+              <g class="cls-266">
+                <g class="cls-12">
+                  <path class="cls-360" d="M17.11,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-193" d="M17.28,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-130">
+                <g class="cls-12">
+                  <path class="cls-360" d="M17.28,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-119" d="M17.44,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-310">
+                <g class="cls-12">
+                  <path class="cls-360" d="M17.44,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-91" d="M17.61,21.55h-.02s-.02-.02-.03-.03v-.4l.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-220">
+                <g class="cls-12">
+                  <path class="cls-360" d="M17.61,21.55h-.02s-.02-.02-.03-.03v-.4l.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-142" d="M17.77,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-219">
+                <g class="cls-12">
+                  <path class="cls-360" d="M17.77,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-37" d="M17.94,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-39">
+                <g class="cls-12">
+                  <path class="cls-360" d="M17.94,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-343" d="M18.1,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-25">
+                <g class="cls-12">
+                  <path class="cls-360" d="M18.1,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-95" d="M18.27,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-188">
+                <g class="cls-12">
+                  <path class="cls-360" d="M18.27,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-180" d="M18.44,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02l.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-236">
+                <g class="cls-12">
+                  <path class="cls-360" d="M18.44,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02l.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-121" d="M18.6,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-112">
+                <g class="cls-12">
+                  <path class="cls-360" d="M18.6,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-74" d="M18.77,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-378">
+                <g class="cls-12">
+                  <path class="cls-360" d="M18.77,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-125" d="M18.93,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+              <g class="cls-309">
+                <g class="cls-12">
+                  <path class="cls-360" d="M18.93,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-114" d="M19.1,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-334">
+                <g class="cls-12">
+                  <path class="cls-360" d="M19.1,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-49" d="M19.27,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-358">
+                <g class="cls-12">
+                  <path class="cls-360" d="M19.27,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-340" d="M19.43,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+              <g class="cls-274">
+                <g class="cls-12">
+                  <path class="cls-360" d="M19.43,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-286" d="M19.6,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-111">
+                <g class="cls-12">
+                  <path class="cls-360" d="M19.6,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-163" d="M19.76,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-327">
+                <g class="cls-12">
+                  <path class="cls-360" d="M19.76,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-148" d="M19.93,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-317">
+                <g class="cls-12">
+                  <path class="cls-360" d="M19.93,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-58" d="M20.09,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+              <g class="cls-252">
+                <g class="cls-12">
+                  <path class="cls-360" d="M20.09,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-99" d="M20.26,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-67">
+                <g class="cls-12">
+                  <path class="cls-360" d="M20.26,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-120" d="M20.43,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-34">
+                <g class="cls-12">
+                  <path class="cls-360" d="M20.43,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-128" d="M20.59,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-42">
+                <g class="cls-12">
+                  <path class="cls-360" d="M20.59,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-161" d="M20.76,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+              <g class="cls-77">
+                <g class="cls-12">
+                  <path class="cls-360" d="M20.76,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-279" d="M20.92,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-131">
+                <g class="cls-12">
+                  <path class="cls-360" d="M20.92,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-244" d="M21.09,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-384">
+                <g class="cls-12">
+                  <path class="cls-360" d="M21.09,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-202" d="M21.26,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+              <g class="cls-144">
+                <g class="cls-12">
+                  <path class="cls-360" d="M21.26,21.55h-.02l-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4l-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-158" d="M21.42,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+              <g class="cls-346">
+                <g class="cls-12">
+                  <path class="cls-360" d="M21.42,21.55h-.02s-.02-.02-.03-.03v-.4s.02-.02.03-.03h.02s.02.02.03.03v.4s-.02.02-.03.03Z"/>
+                </g>
+              </g>
+            </g>
+          </g>
+          <g>
+            <g>
+              <path class="cls-296" d="M14.5,6.34h0c-.18,0-.32-.14-.32-.32v-.43h.65v.43c0,.18-.14.32-.32.32Z"/>
+              <g class="cls-308">
+                <g class="cls-12">
+                  <path class="cls-360" d="M14.5,6.34h0c-.18,0-.32-.14-.32-.32v-.43h.65v.43c0,.18-.14.32-.32.32Z"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <path class="cls-359" d="M14.69,6.06h-.37c-.18,0-.32-.14-.32-.32v-2.73c0-.28.23-.51.51-.51h0c.28,0,.51.23.51.51v2.73c0,.18-.14.32-.32.32Z"/>
+              <g class="cls-372">
+                <g class="cls-12">
+                  <path class="cls-360" d="M14.69,6.06h-.37c-.18,0-.32-.14-.32-.32v-2.73c0-.28.23-.51.51-.51h0c.28,0,.51.23.51.51v2.73c0,.18-.14.32-.32.32Z"/>
+                </g>
+              </g>
+            </g>
+            <rect class="cls-7" x="14" y="5.77" width="1.01" height=".06"/>
+            <rect class="cls-6" x="14" y="2.78" width="1.01" height=".06"/>
+            <g>
+              <path class="cls-8" d="M14.13,5.66h0s-.06-.03-.06-.06v-2.65s.03-.06.06-.06h0s.06.03.06.06v2.65s-.03.06-.06.06Z"/>
+              <path class="cls-4" d="M14.32,5.66h0s-.06-.03-.06-.06v-2.65s.03-.06.06-.06h0s.06.03.06.06v2.65s-.03.06-.06.06Z"/>
+              <path class="cls-3" d="M14.5,5.66h0s-.06-.03-.06-.06v-2.65s.03-.06.06-.06h0s.06.03.06.06v2.65s-.03.06-.06.06Z"/>
+              <path class="cls-11" d="M14.69,5.66h0s-.06-.03-.06-.06v-2.65s.03-.06.06-.06h0s.06.03.06.06v2.65s-.03.06-.06.06Z"/>
+              <path class="cls-13" d="M14.87,5.66h0s-.06-.03-.06-.06v-2.65s.03-.06.06-.06h0s.06.03.06.06v2.65s-.03.06-.06.06Z"/>
+            </g>
+          </g>
+          <g>
+            <path class="cls-82" d="M14.5,13.18c-1.91,0-3.46-1.55-3.46-3.46,0-1.91,1.55-3.46,3.46-3.46,1.91,0,3.46,1.55,3.46,3.46,0,1.91-1.55,3.46-3.46,3.46h0ZM14.5,6.71c-.8,0-1.56.31-2.13.88-.57.57-.88,1.32-.88,2.13,0,.8.31,1.56.88,2.13.57.57,1.32.88,2.13.88.8,0,1.56-.31,2.13-.88.57-.57.88-1.32.88-2.13,0-.8-.31-1.56-.88-2.13-.57-.57-1.32-.88-2.13-.88h0Z"/>
+            <g class="cls-162">
+              <g class="cls-12">
+                <path class="cls-360" d="M14.5,13.18c-1.91,0-3.46-1.55-3.46-3.46,0-1.91,1.55-3.46,3.46-3.46,1.91,0,3.46,1.55,3.46,3.46,0,1.91-1.55,3.46-3.46,3.46h0ZM14.5,6.71c-.8,0-1.56.31-2.13.88-.57.57-.88,1.32-.88,2.13,0,.8.31,1.56.88,2.13.57.57,1.32.88,2.13.88.8,0,1.56-.31,2.13-.88.57-.57.88-1.32.88-2.13,0-.8-.31-1.56-.88-2.13-.57-.57-1.32-.88-2.13-.88h0Z"/>
+              </g>
+            </g>
+          </g>
+          <g>
+            <g>
+              <g>
+                <path class="cls-124" d="M7.36,35.4h-.01s-.15-.05-.15-.05l-.12.38-.1.71s.06.07.08.02l.32-.64.12-.38-.15-.05Z"/>
+                <g class="cls-233">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M7.36,35.4h-.01s-.15-.05-.15-.05l-.12.38-.1.71s.06.07.08.02l.32-.64.12-.38-.15-.05Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-48" d="M10.94,23.6l1.04-3.37.19-.62.31-1.01.29-.13,1.6-5.16-1.18-2.18-.32-.1-.31,1,.2.16-.15.44-.19-.14-6.03,19.44c-.12.39-.12.8,0,1.18l.75,2.32.33.1,3.62-11.66-.17-.28Z"/>
+                <g class="cls-241">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M10.94,23.6l1.04-3.37.19-.62.31-1.01.29-.13,1.6-5.16-1.18-2.18-.32-.1-.31,1,.2.16-.15.44-.19-.14-6.03,19.44c-.12.39-.12.8,0,1.18l.75,2.32.33.1,3.62-11.66-.17-.28Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-325" d="M6.75,33c-.1-.32-.1-.65,0-.97l6.24-20.11c.03-.1.17-.12.22-.02l.76,1.41s.02.06,0,.09l-1.49,4.81-.29.13-1.65,5.31.17.28-3.38,10.88-.59-1.81Z"/>
+                <g class="cls-307">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M6.75,33c-.1-.32-.1-.65,0-.97l6.24-20.11c.03-.1.17-.12.22-.02l.76,1.41s.02.06,0,.09l-1.49,4.81-.29.13-1.65,5.31.17.28-3.38,10.88-.59-1.81Z"/>
+                  </g>
+                </g>
+              </g>
+            </g>
+            <g>
+              <g>
+                <path class="cls-167" d="M21.64,35.4h.01s.15-.05.15-.05l.12.38.1.71s-.06.07-.08.02l-.32-.64-.12-.38.15-.05Z"/>
+                <g class="cls-347">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M21.64,35.4h.01s.15-.05.15-.05l.12.38.1.71s-.06.07-.08.02l-.32-.64-.12-.38.15-.05Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-306" d="M18.06,23.6l-1.04-3.37-.19-.62-.31-1.01-.29-.13-1.6-5.16,1.18-2.18.32-.1.31,1-.09.07.15.44.07-.05,6.03,19.44c.12.39.12.8,0,1.18l-.75,2.32-.33.1-3.62-11.66.17-.28Z"/>
+                <g class="cls-353">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M18.06,23.6l-1.04-3.37-.19-.62-.31-1.01-.29-.13-1.6-5.16,1.18-2.18.32-.1.31,1-.09.07.15.44.07-.05,6.03,19.44c.12.39.12.8,0,1.18l-.75,2.32-.33.1-3.62-11.66.17-.28Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-262" d="M18.29,23.92l.17-.28-1.65-5.31-.29-.13-1.5-4.82s0-.05,0-.07l.8-1.49c.04-.07.14-.06.16.02l6.26,20.19c.1.32.1.65,0,.97l-.59,1.81-3.38-10.88Z"/>
+                <g class="cls-115">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M18.29,23.92l.17-.28-1.65-5.31-.29-.13-1.5-4.82s0-.05,0-.07l.8-1.49c.04-.07.14-.06.16.02l6.26,20.19c.1.32.1.65,0,.97l-.59,1.81-3.38-10.88Z"/>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+          <g>
+            <g>
+              <rect class="cls-268" x="14.16" y="18.82" width=".7" height="5.05" rx=".35" ry=".35"/>
+              <g class="cls-260">
+                <g class="cls-12">
+                  <rect class="cls-360" x="14.16" y="18.82" width=".7" height="5.05" rx=".35" ry=".35"/>
+                </g>
+              </g>
+            </g>
+            <g>
+              <g>
+                <path class="cls-313" d="M14.85,19.06h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-164">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,19.06h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-224" d="M14.85,19.26h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-339">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,19.26h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-285" d="M14.85,19.45h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-83">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,19.45h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-1" d="M14.85,19.65h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-295">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,19.65h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-281" d="M14.85,19.84h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-322">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,19.84h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-214" d="M14.85,20.04h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-146">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,20.04h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-185" d="M14.85,20.23h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-98">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,20.23h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-159" d="M14.85,20.43h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-182">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,20.43h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-301" d="M14.85,20.62h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-57">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,20.62h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-15" d="M14.85,20.81h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-24">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,20.81h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-341" d="M14.85,21.01h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-27">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,21.01h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-356" d="M14.85,21.2h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-36">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,21.2h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-45" d="M14.85,21.4h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-61">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,21.4h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-312" d="M14.85,21.59h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-382">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,21.59h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-329" d="M14.85,21.79h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-175">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,21.79h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-320" d="M14.85,21.98h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-63">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,21.98h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-272" d="M14.85,22.18h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-66">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,22.18h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-314" d="M14.85,22.37h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-76">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,22.37h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-179" d="M14.85,22.57h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-278">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,22.57h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-22" d="M14.85,22.76h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-350">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,22.76h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-97" d="M14.85,22.95h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-245">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,22.95h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-305" d="M14.85,23.15h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-357">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,23.15h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-251" d="M14.85,23.34h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-108">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,23.34h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-253" d="M14.85,23.54h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-364">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,23.54h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+              <g>
+                <path class="cls-280" d="M14.85,23.73h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                <g class="cls-235">
+                  <g class="cls-12">
+                    <path class="cls-360" d="M14.85,23.73h-.7s-.06-.03-.06-.06h0s.03-.06.06-.06h.7s.06.03.06.06h0s-.03.06-.06.06Z"/>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+          <g>
+            <circle class="cls-70" cx="14.5" cy="12.93" r="1"/>
+            <g class="cls-71">
+              <g class="cls-12">
+                <circle class="cls-360" cx="14.5" cy="12.93" r="1"/>
+              </g>
+            </g>
+          </g>
+          <path class="cls-187" d="M15.16,12.93c0,.36-.29.66-.66.66s-.66-.29-.66-.66.29-.66.66-.66.66.29.66.66Z"/>
+          <g>
+            <path class="cls-255" d="M7.91,21.32c0,.26-.21.48-.48.48s-.48-.21-.48-.48.21-.48.48-.48.48.21.48.48Z"/>
+            <g class="cls-292">
+              <g class="cls-12">
+                <path class="cls-360" d="M7.91,21.32c0,.26-.21.48-.48.48s-.48-.21-.48-.48.21-.48.48-.48.48.21.48.48Z"/>
+              </g>
+            </g>
+          </g>
+          <g>
+            <path class="cls-321" d="M22.05,21.32c0,.26-.21.48-.48.48s-.48-.21-.48-.48.21-.48.48-.48.48.21.48.48Z"/>
+            <g class="cls-335">
+              <g class="cls-12">
+                <path class="cls-360" d="M22.05,21.32c0,.26-.21.48-.48.48s-.48-.21-.48-.48.21-.48.48-.48.48.21.48.48Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <path class="cls-9" d="M22.59,33.11c.12-.38.13-.8,0-1.18l-3.23-10.41h.02s.02.02.03.03h.02l.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.02,0,.02,0c.07.16.24.28.43.28.26,0,.48-.21.48-.48s-.21-.48-.48-.48c-.19,0-.36.12-.43.28h-.02s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02l-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02l-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02l-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-2.67-8.6-2.67-8.6c.84-.63,1.39-1.64,1.39-2.77,0-1.84-1.44-3.34-3.25-3.45.07-.05.11-.13.12-.22.1-.03.17-.11.18-.22h0v-2.92s0-.04,0-.06h0v-.06h-.02c-.05-.16-.21-.28-.39-.28h-.19c-.18,0-.33.12-.39.28h-.02v.06h0s0,.04,0,.06v2.92h0c.01.1.08.19.18.22,0,.09.05.17.12.22-1.81.11-3.25,1.61-3.25,3.45,0,1.13.54,2.13,1.39,2.77l-2.68,8.63h-.08s-.02-.02-.03-.03h-.02l-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02l-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02l-.03.03h0s-.08,0-.08,0c-.07-.16-.24-.28-.43-.28-.26,0-.48.21-.48.48s.21.48.48.48c.19,0,.36-.12.43-.28h.08s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02l.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02l.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.01.02.02.03l-3.22,10.39c-.12.39-.12.8,0,1.18l.75,2.32h.01s-.09.3-.09.3l-.1.71s.06.07.08.02l.32-.64.09-.29h.01s3.62-11.65,3.62-11.65l-.17-.28.65-2.09h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02l.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02l.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.01.02.02.02c0,0,0,0,0,0,0,.03.03.06.06.06h.01v.08h-.01s-.06.03-.06.06.03.06.06.06h.01v.08h-.01s-.06.03-.06.06.03.06.06.06h.01v.08h-.01s-.06.03-.06.06.03.06.06.06h.01v.08h-.01s-.06.03-.06.06.03.06.06.06h.01v.08h-.01s-.06.03-.06.06.03.06.06.06h.01v.08h-.01s-.06.03-.06.06.03.06.06.06h.01v.08h-.01s-.06.03-.06.06.03.06.06.06h.01v.08h-.01s-.06.03-.06.06.03.06.06.06h.01v.08h-.01s-.06.03-.06.06.03.06.06.06h.01v.08h-.01s-.06.03-.06.06.03.06.06.06h.01v.08h-.01s-.06.03-.06.06.03.06.06.06h.04c.04.08.12.13.21.13h.23c.09,0,.17-.05.21-.13h.02s.06-.03.06-.06c0-.03-.02-.05-.05-.06v-.08s.05-.03.05-.06-.02-.05-.05-.06v-.08s.05-.03.05-.06-.02-.05-.05-.06v-.08s.05-.03.05-.06-.02-.05-.05-.06v-.08s.05-.03.05-.06-.02-.05-.05-.06v-.08s.05-.03.05-.06-.02-.05-.05-.06v-.08s.05-.03.05-.06-.02-.05-.05-.06v-.08s.05-.03.05-.06-.02-.05-.05-.06v-.08s.05-.03.05-.06-.02-.05-.05-.06v-.08s.05-.03.05-.06-.02-.05-.05-.06v-.08s.05-.03.05-.06-.02-.05-.05-.06v-.08s.05-.03.05-.06c0,0,0-.02,0-.02h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02l.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03h.02s.02-.02.03-.03h0s.09,0,.09,0h0s.02.02.03.03l.64,2.06-.17.28,3.62,11.66h.01s.09.29.09.29l.32.64s.08.02.08-.02l-.1-.71-.09-.29h.01s.75-2.33.75-2.33ZM11.5,9.72c0-.8.31-1.56.88-2.13.57-.57,1.32-.88,2.13-.88.8,0,1.56.31,2.13.88.57.57.88,1.32.88,2.13,0,.8-.31,1.56-.88,2.13-.06.06-.13.12-.2.18l-.31-1-.32.1-.59,1.09c-.18-.18-.43-.29-.71-.29s-.52.11-.71.29l-.59-1.09-.32-.1-.31,1,.16.13c-.13-.09-.25-.2-.37-.31-.57-.57-.88-1.32-.88-2.13ZM12.62,12.62h0s-.03-.02-.03-.02c0,0,.02.01.03.02ZM17.14,21.12h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02l-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02l-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s0,0,0,0c0-.02-.02-.03-.04-.03v-.08s.05-.03.05-.06-.02-.05-.05-.06v-.08s.05-.03.05-.06-.02-.05-.05-.06v-.08s.05-.03.05-.06-.02-.05-.05-.06v-.08s.05-.03.05-.06-.02-.05-.05-.06v-.08s.05-.03.05-.06-.02-.05-.05-.06v-.08s.05-.03.05-.06h0s-.02-.05-.05-.06v-.08s.05-.03.05-.06-.02-.05-.05-.06v-.08s.05-.03.05-.06-.02-.05-.05-.06v-.08s.05-.03.05-.06-.02-.05-.05-.06v-.08s.05-.03.05-.06-.02-.05-.05-.06v-.08s.05-.03.05-.06c0-.03-.03-.06-.06-.06h-.02c-.04-.08-.12-.13-.21-.13h-.23c-.09,0-.17.05-.21.13h-.04s-.06.03-.06.06.03.06.06.06h.01v.08h-.01s-.06.03-.06.06.03.06.06.06h.01v.08h-.01s-.06.03-.06.06.03.06.06.06h.01v.08h-.01s-.06.03-.06.06.03.06.06.06h.01v.08h-.01s-.06.03-.06.06.03.06.06.06h.01v.08h-.01s-.06.03-.06.06h0s.03.06.06.06h.01v.08h-.01s-.06.03-.06.06.03.06.06.06h.01v.08h-.01s-.06.03-.06.06.03.06.06.06h.01v.08h-.01s-.06.03-.06.06.03.06.06.06h.01v.08h-.01s-.06.03-.06.06.03.06.06.06h.01v.08h-.01s-.06.03-.06.06.03.06.06.06h.01v.08h-.01s-.01,0-.02,0c0,0,0,0,0,0h-.02l-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02l-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02l-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02l-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02l-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02l-.03.03h0s-.09,0-.09,0h0s-.02-.02-.03-.03h-.02s-.02.02-.03.03h0s-.05,0-.05,0l.27-.88.19-.62.31-1.01.29-.13,1.42-4.58c.09.03.19.04.29.04s.2-.02.29-.04l1.42,4.58.29.13.31,1.01.19.62.27.86s0,0-.01-.01h-.02s-.02.02-.03.03h0s-.09,0-.09,0Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

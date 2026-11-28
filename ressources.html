@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <meta name="learning platform" content="Bootstrap 5.3.0-alpha1" />
+    <meta name="Selim Elyahyioui" content="5XFRONT" />
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/x-icon" href="pictures/icons/learn-icon.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet" />
+    <title>Learning Platform</title>
+  </head>
+  <body>
+    <header class="w-auto">
+      <!-- Navigation -->
+      <nav class="navbar navbar-expand-xl bg-body-tertiary border-bottom">
+        <div class="container-fluid px-4">
+          <a
+            class="navbar-brand d-flex align-items-center mb-0"
+            href="index.html">
+            <img
+              src="pictures/icons/learn-icon.png"
+              alt="LearnUp Logo"
+              width="30"
+              height="30"
+              class="d-inline-block align-text-top me-2" />
+            <span>LearnUp</span>
+          </a>
+          <button
+            class="navbar-toggler ms-auto"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarBasic"
+            aria-controls="navbarBasic"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-xl-end"
+            id="navbarBasic">
+            <ul class="navbar-nav mb-2 mb-xl-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html"
+                  >Accueil</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="exercices.html">Exercices</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="ressources.html">Ressources</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+            </ul>
+
+            <div class="d-flex justify-content-xl-end mt-3 mt-xl-0 ms-xl-3">
+              <button
+                type="button"
+                class="btn btn-outline-primary btn-sm"
+                id="themeToggle"
+                aria-label="Activer le mode sombre"
+                aria-pressed="false">
+                <span class="visually-hidden">Activer le mode sombre</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="container my-5 px-4">
+      <h1 class="mb-4 text-center t">Ressources</h1>
+      <figure
+        class="d-flex flex-column justify-content-center align-items-center mb">
+        <img
+          src="pictures/Wavy_Edu-01_Single-12.png"
+          alt="Illustration d'apprentissage"
+          class="img-fluid hero-image mb-0" />
+        <figcaption class="text-center text-muted fst-italic">
+          Illustration designed by vectorjuice -
+          <a
+            href="https://www.magnific.com/free-vector/interesting-chemistry-facts-online-searching-self-education-exam-preparing-internet-surfing-man-woman-characters-browsing-scientific-website_12145572.htm"
+            target="_blank"
+            >Magnific</a
+          >
+        </figcaption>
+        <blockquote class="blockquote fst-italic mt-5">
+          <p>
+            «&nbsp;L'éducation est l'arme la plus puissante que vous puissiez
+            utiliser pour changer le&nbsp;monde.&nbsp;»
+          </p>
+        </blockquote>
+        <p class="blockquote-footer mt-2">Nelson Mandela</p>
+      </figure>
+      <section class="my-5">
+        <h2 class="mb-3">Liens utiles</h2>
+        <div
+          class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3"
+          id="ressourcesContainer"></div>
+      </section>
+      <section class="my-5">
+        <h2 class="mb-3">Téléchargements</h2>
+        <div id="filesContainer"></div>
+      </section>
+      <section class="my-5">
+        <h2 class="mb-3">Notion</h2>
+        <p class="text-muted mb-3">
+          Apprends à utiliser Notion pour organiser tes cours et révisions
+          efficacement.
+        </p>
+        <div class="row">
+          <div class="col-12 col-md-8 col-lg-6">
+            <div class="ratio ratio-16x9">
+              <iframe
+                src="https://www.youtube.com/embed/OP9FBnOwL0s"
+                title="Notion pour Étudiants : Organise tes Cours et Révisions Facilement">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
